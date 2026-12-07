@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "verified_on": "2026-11-30",
+  "verified_on": "2026-12-07",
   "username": "jabrailkhalil",
   "query": "is:pr author:jabrailkhalil is:merged -user:jabrailkhalil",
   "pull_requests": [
@@ -208,6 +208,13 @@
       "merged_at": "2026-11-07T14:28:14Z"
     },
     {
+      "repository": "QwenLM/qwen-code",
+      "number": 15518,
+      "title": "test(feishu): consolidate inbound-file coverage and pin scoped rollback",
+      "url": "https://github.com/QwenLM/qwen-code/pull/15518",
+      "merged_at": "2026-12-03T02:49:28Z"
+    },
+    {
       "repository": "TheAlgorithms/Python",
       "number": 15228,
       "title": "fix(sorts): validate bucket count in bucket_sort",
@@ -229,6 +236,13 @@
       "merged_at": "2026-10-02T02:26:35Z"
     },
     {
+      "repository": "apache/nullaway",
+      "number": 1839,
+      "title": "Replace deprecated addSourceFile calls in AndroidTest",
+      "url": "https://github.com/apache/nullaway/pull/1839",
+      "merged_at": "2026-09-15T15:36:22Z"
+    },
+    {
       "repository": "clastix/kamaji",
       "number": 1311,
       "title": "fix(konnectivity): render egress selector flag in deterministic position",
@@ -243,6 +257,13 @@
       "merged_at": "2026-09-15T17:39:52Z"
     },
     {
+      "repository": "firebase/superstatic",
+      "number": 593,
+      "title": "fix!: treat explicit configuration as complete",
+      "url": "https://github.com/firebase/superstatic/pull/593",
+      "merged_at": "2026-12-04T17:58:26Z"
+    },
+    {
       "repository": "future-agi/traceAI",
       "number": 276,
       "title": "fix(google-genai): preserve distinct streaming response parts",
@@ -255,6 +276,13 @@
       "title": "feat(n8n): add workflow and node execution tracing",
       "url": "https://github.com/future-agi/traceAI/pull/280",
       "merged_at": "2026-11-09T19:00:47Z"
+    },
+    {
+      "repository": "genkit-ai/genkit-python",
+      "number": 166,
+      "title": "fix(middleware): align skills discovery and catalog ownership",
+      "url": "https://github.com/genkit-ai/genkit-python/pull/166",
+      "merged_at": "2026-12-01T19:57:17Z"
     },
     {
       "repository": "getsotto/sotto-action",
@@ -558,13 +586,6 @@
       "merged_at": "2026-09-08T16:34:49Z"
     },
     {
-      "repository": "uber/NullAway",
-      "number": 1839,
-      "title": "Replace deprecated addSourceFile calls in AndroidTest",
-      "url": "https://github.com/uber/NullAway/pull/1839",
-      "merged_at": "2026-09-15T15:36:22Z"
-    },
-    {
       "repository": "ulianachupanova/apartment13",
       "number": 1,
       "title": "Убрать швы текстур и поправить управление",
@@ -597,27 +618,27 @@
     {
       "name": "1andrevich/Re-filter-lists",
       "url": "https://github.com/1andrevich/Re-filter-lists",
-      "stars": 1372
+      "stars": 1371
     },
     {
       "name": "AcademySoftwareFoundation/MaterialX",
       "url": "https://github.com/AcademySoftwareFoundation/MaterialX",
-      "stars": 2317
+      "stars": 2324
     },
     {
       "name": "Agenta-AI/agenta",
       "url": "https://github.com/Agenta-AI/agenta",
-      "stars": 4950
+      "stars": 4971
     },
     {
       "name": "Bionus/imgbrd-grabber",
       "url": "https://github.com/Bionus/imgbrd-grabber",
-      "stars": 3242
+      "stars": 3247
     },
     {
       "name": "HKUDS/LightRAG",
       "url": "https://github.com/HKUDS/LightRAG",
-      "stars": 40956
+      "stars": 41062
     },
     {
       "name": "IzanVil/datasemver",
@@ -627,7 +648,7 @@
     {
       "name": "JqyModi/codex-multi-launcher",
       "url": "https://github.com/JqyModi/codex-multi-launcher",
-      "stars": 168
+      "stars": 171
     },
     {
       "name": "ONEARMY/community-platform",
@@ -637,27 +658,32 @@
     {
       "name": "OpenHands/OpenHands",
       "url": "https://github.com/OpenHands/OpenHands",
-      "stars": 94613
+      "stars": 95062
     },
     {
       "name": "QwenLM/qwen-code",
       "url": "https://github.com/QwenLM/qwen-code",
-      "stars": 31050
+      "stars": 31183
     },
     {
       "name": "TheAlgorithms/Python",
       "url": "https://github.com/TheAlgorithms/Python",
-      "stars": 226559
+      "stars": 226676
     },
     {
       "name": "apache/arrow-rs",
       "url": "https://github.com/apache/arrow-rs",
-      "stars": 3685
+      "stars": 3688
+    },
+    {
+      "name": "apache/nullaway",
+      "url": "https://github.com/apache/nullaway",
+      "stars": 4141
     },
     {
       "name": "clastix/kamaji",
       "url": "https://github.com/clastix/kamaji",
-      "stars": 2105
+      "stars": 2110
     },
     {
       "name": "finos/FDC3",
@@ -665,9 +691,19 @@
       "stars": 276
     },
     {
+      "name": "firebase/superstatic",
+      "url": "https://github.com/firebase/superstatic",
+      "stars": 1114
+    },
+    {
       "name": "future-agi/traceAI",
       "url": "https://github.com/future-agi/traceAI",
-      "stars": 269
+      "stars": 270
+    },
+    {
+      "name": "genkit-ai/genkit-python",
+      "url": "https://github.com/genkit-ai/genkit-python",
+      "stars": 14
     },
     {
       "name": "getsotto/sotto-action",
@@ -677,27 +713,27 @@
     {
       "name": "gofiber/fiber",
       "url": "https://github.com/gofiber/fiber",
-      "stars": 40363
+      "stars": 40447
     },
     {
       "name": "google-deepmind/optax",
       "url": "https://github.com/google-deepmind/optax",
-      "stars": 2373
+      "stars": 2379
     },
     {
       "name": "google/adk-go",
       "url": "https://github.com/google/adk-go",
-      "stars": 9030
+      "stars": 9059
     },
     {
       "name": "google/benchmark",
       "url": "https://github.com/google/benchmark",
-      "stars": 10547
+      "stars": 10559
     },
     {
       "name": "google/pprof",
       "url": "https://github.com/google/pprof",
-      "stars": 9336
+      "stars": 9337
     },
     {
       "name": "guillermomolina/protos",
@@ -707,12 +743,12 @@
     {
       "name": "internetarchive/openlibrary",
       "url": "https://github.com/internetarchive/openlibrary",
-      "stars": 6990
+      "stars": 7004
     },
     {
       "name": "jax-ml/jax",
       "url": "https://github.com/jax-ml/jax",
-      "stars": 36699
+      "stars": 36734
     },
     {
       "name": "junixlabs/traceos",
@@ -722,82 +758,77 @@
     {
       "name": "jzjzzzzzzz/agent-me",
       "url": "https://github.com/jzjzzzzzzz/agent-me",
-      "stars": 632
+      "stars": 635
     },
     {
       "name": "kroxylicious/kroxylicious",
       "url": "https://github.com/kroxylicious/kroxylicious",
-      "stars": 336
+      "stars": 338
     },
     {
       "name": "lacs-project/sysknife",
       "url": "https://github.com/lacs-project/sysknife",
-      "stars": 347
+      "stars": 376
     },
     {
       "name": "libredb/libredb-studio",
       "url": "https://github.com/libredb/libredb-studio",
-      "stars": 1380
+      "stars": 1393
     },
     {
       "name": "marmelab/react-admin",
       "url": "https://github.com/marmelab/react-admin",
-      "stars": 27009
+      "stars": 27019
     },
     {
       "name": "nexmoe/VidBee",
       "url": "https://github.com/nexmoe/VidBee",
-      "stars": 11237
+      "stars": 11265
     },
     {
       "name": "nexmoe/vscode-monitor-pro",
       "url": "https://github.com/nexmoe/vscode-monitor-pro",
-      "stars": 222
+      "stars": 224
     },
     {
       "name": "oppia/oppia-android",
       "url": "https://github.com/oppia/oppia-android",
-      "stars": 422
+      "stars": 424
     },
     {
       "name": "orka-agents/orka",
       "url": "https://github.com/orka-agents/orka",
-      "stars": 53
+      "stars": 52
     },
     {
       "name": "orval-labs/orval",
       "url": "https://github.com/orval-labs/orval",
-      "stars": 6667
+      "stars": 6678
     },
     {
       "name": "puppeteer/puppeteer",
       "url": "https://github.com/puppeteer/puppeteer",
-      "stars": 95920
+      "stars": 95942
     },
     {
       "name": "pyro-ppl/numpyro",
       "url": "https://github.com/pyro-ppl/numpyro",
-      "stars": 2787
+      "stars": 2791
     },
     {
       "name": "roboflow/supervision",
       "url": "https://github.com/roboflow/supervision",
-      "stars": 51753
+      "stars": 51965
     },
     {
       "name": "slidevjs/slidev",
       "url": "https://github.com/slidevjs/slidev",
-      "stars": 49685
+      "stars": 49767
     },
     {
       "name": "soft-track/soft-track",
       "url": "https://github.com/soft-track/soft-track",
-      "stars": 14
-    },
-    {
-      "name": "uber/NullAway",
-      "url": "https://github.com/uber/NullAway",
-      "stars": 4139
+      "stars": 15
     },
     {
       "name": "ulianachupanova/apartment13",
@@ -807,7 +838,7 @@
     {
       "name": "valyala/fasthttp",
       "url": "https://github.com/valyala/fasthttp",
-      "stars": 23530
+      "stars": 23526
     },
     {
       "name": "vyncint/termlens",
@@ -817,7 +848,7 @@
     {
       "name": "xberg-io/html-to-markdown",
       "url": "https://github.com/xberg-io/html-to-markdown",
-      "stars": 891
+      "stars": 897
     }
   ]
 }
