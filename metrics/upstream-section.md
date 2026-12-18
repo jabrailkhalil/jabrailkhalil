@@ -1,17 +1,10 @@
-**88 merged PRs across 48 upstream projects**, verified on **14 December 2026**.
+# Open source contributions
 
-[![Merged upstream PRs](https://img.shields.io/badge/merged_upstream_PRs-88-2EA44F?style=flat-square&logo=github)](https://github.com/pulls?q=is%3Apr%20author%3Ajabrailkhalil%20is%3Amerged%20-user%3Ajabrailkhalil)
-[![Upstream projects](https://img.shields.io/badge/upstream_projects-48-0EA5E9?style=flat-square)](https://github.com/pulls?q=is%3Apr%20author%3Ajabrailkhalil%20is%3Amerged%20-user%3Ajabrailkhalil)
+**88 merged pull requests across 48 projects** as of 14 December 2026.
 
-Including **2 contributions accepted through upstream imports**, the total is **90 accepted contributions across 50 projects**. GitHub records those imported PRs as closed without a merge timestamp, so they are listed separately:
+[GitHub search](https://github.com/search?q=is%3Apr%20author%3Ajabrailkhalil%20is%3Amerged%20-user%3Ajabrailkhalil&type=pullrequests) · [Weekly snapshot](./upstream.json) · [Charts](#charts)
 
-- [google/adk-python #7406](https://github.com/google/adk-python/pull/7406) — SQLite in-memory session retention; [accepted commit](https://github.com/google/adk-python/commit/51a20e24918c8d4b2b05909f408fc1c79f80020a).
-- [pytorch/pytorch #196518](https://github.com/pytorch/pytorch/pull/196518) — CPython 3.13 list-comprehension tests for Dynamo; [accepted commit](https://github.com/pytorch/pytorch/commit/11cc3f2c2feafe59bf1d7f19c46edaa02b3eac25).
-
-These counts describe accepted upstream work; release inclusion and downstream adoption are separate questions.
-
-<details>
-<summary><strong>All 48 projects and 88 merged PRs</strong></summary>
+The table covers merges outside my own repositories. Star counts reflect the same snapshot.
 
 | Project | Stars | Merged PRs |
 | --- | ---: | --- |
@@ -64,21 +57,24 @@ These counts describe accepted upstream work; release inclusion and downstream a
 | [junixlabs/traceos](https://github.com/junixlabs/traceos) | 0 ⭐ | [#23](https://github.com/junixlabs/traceos/pull/23) |
 | [ulianachupanova/apartment13](https://github.com/ulianachupanova/apartment13) | 0 ⭐ | [#1](https://github.com/ulianachupanova/apartment13/pull/1) |
 
-Stars are a dated GitHub snapshot. Own repositories and open or unmerged PRs are excluded.
+## Changes imported by maintainers
 
-</details>
+GitHub marks these PRs as closed because maintainers imported the changes directly. Including them brings the total to **90 accepted contributions across 50 projects**.
 
-<a href="https://github.com/pulls?q=is%3Apr%20author%3Ajabrailkhalil%20is%3Amerged%20-user%3Ajabrailkhalil"><img width="100%" alt="88 merged PRs across 48 upstream projects and repository star context" src="./assets/upstream-impact.svg" /></a>
+- [google/adk-python #7406](https://github.com/google/adk-python/pull/7406) — SQLite in-memory session retention ([commit](https://github.com/google/adk-python/commit/51a20e24918c8d4b2b05909f408fc1c79f80020a)).
+- [pytorch/pytorch #196518](https://github.com/pytorch/pytorch/pull/196518) — CPython 3.13 list-comprehension tests for Dynamo ([commit](https://github.com/pytorch/pytorch/commit/11cc3f2c2feafe59bf1d7f19c46edaa02b3eac25)).
+
+## Charts
+
+![Merged PRs by upstream repository](../assets/contribution-spectrum.svg)
+
+![Monthly upstream merge counts](../assets/merged-pr-momentum.svg)
 
 <details>
-<summary><strong>Contribution breakdown and history</strong></summary>
+<summary>Repository sizes by star count</summary>
 
-![Merged PRs by upstream repository](./assets/contribution-spectrum.svg)
+![Top ten upstream repositories by stars](../assets/upstream-impact.svg)
 
-![Distribution of upstream repository sizes](./assets/project-scale.svg)
-
-![Monthly upstream merge counts](./assets/merged-pr-momentum.svg)
+![Distribution of upstream repository sizes](../assets/project-scale.svg)
 
 </details>
-
-[Live merged-PR query](https://github.com/pulls?q=is%3Apr%20author%3Ajabrailkhalil%20is%3Amerged%20-user%3Ajabrailkhalil) · [Verified snapshot](./metrics/upstream.json) · Counts, table and charts refresh together weekly.

@@ -19,7 +19,7 @@ from zoneinfo import ZoneInfo
 
 USER = "jabrailkhalil"
 QUERY = f"is:pr author:{USER} is:merged -user:{USER}"
-SEARCH_URL = "https://github.com/pulls?q=" + quote(QUERY, safe="")
+SEARCH_URL = "https://github.com/search?q=" + quote(QUERY, safe="") + "&type=pullrequests"
 IMPORTS = [
     {"repository": "google/adk-python", "number": 7406,
      "commit": "51a20e24918c8d4b2b05909f408fc1c79f80020a",
@@ -170,33 +170,41 @@ def charts(data):
     return result
 
 
-def section(data):
+def profile_summary(data):
+    prs, repos = data["pull_requests"], data["repositories"]
+    return f"[{len(prs)} merged PRs across {len(repos)} projects →](./metrics/upstream-section.md)\n"
+
+
+def report(data):
     prs, repos = data["pull_requests"], data["repositories"]
     merged_keys = {(p["repository"].lower(), p["number"]) for p in prs}
     imports = [i for i in IMPORTS if (i["repository"].lower(), i["number"]) not in merged_keys]
     all_projects = {r["name"].lower() for r in repos} | {i["repository"].lower() for i in imports}
     date = datetime.fromisoformat(data["verified_on"]).strftime("%d %B %Y").lstrip("0")
-    lines = [f"**{len(prs)} merged PRs across {len(repos)} upstream projects**, verified on **{date}**.", "",
-        f"[![Merged upstream PRs](https://img.shields.io/badge/merged_upstream_PRs-{len(prs)}-2EA44F?style=flat-square&logo=github)]({SEARCH_URL})",
-        f"[![Upstream projects](https://img.shields.io/badge/upstream_projects-{len(repos)}-0EA5E9?style=flat-square)]({SEARCH_URL})", "",
-        f"Including **{len(imports)} contributions accepted through upstream imports**, the total is **{len(prs)+len(imports)} accepted contributions across {len(all_projects)} projects**. GitHub records those imported PRs as closed without a merge timestamp, so they are listed separately:", ""]
-    for item in imports:
-        repo, n = item["repository"], item["number"]
-        lines.append(f"- [{repo} #{n}](https://github.com/{repo}/pull/{n}) — {item['description']}; [accepted commit](https://github.com/{repo}/commit/{item['commit']}).")
-    lines += ["", "These counts describe accepted upstream work; release inclusion and downstream adoption are separate questions.", "",
-        "<details>", f"<summary><strong>All {len(repos)} projects and {len(prs)} merged PRs</strong></summary>", "",
+    lines = ["# Open source contributions", "",
+        f"**{len(prs)} merged pull requests across {len(repos)} projects** as of {date}.", "",
+        f"[GitHub search]({SEARCH_URL}) · [Weekly snapshot](./upstream.json) · [Charts](#charts)", "",
+        "The table covers merges outside my own repositories. Star counts reflect the same snapshot.", "",
         "| Project | Stars | Merged PRs |", "| --- | ---: | --- |"]
     for repo in sorted(repos, key=lambda r: (-r["stars"], r["name"])):
         matches = sorted((p for p in prs if p["repository"].lower() == repo["name"].lower()), key=lambda p: p["number"])
         links = ", ".join(f"[#{p['number']}]({p['url']})" for p in matches)
         lines.append(f"| [{repo['name']}]({repo['url']}) | {human(repo['stars'])} ⭐ | {links} |")
-    lines += ["", "Stars are a dated GitHub snapshot. Own repositories and open or unmerged PRs are excluded.", "", "</details>", "",
-        f'<a href="{SEARCH_URL}"><img width="100%" alt="{len(prs)} merged PRs across {len(repos)} upstream projects and repository star context" src="./assets/upstream-impact.svg" /></a>', "",
-        "<details>", "<summary><strong>Contribution breakdown and history</strong></summary>", "",
-        "![Merged PRs by upstream repository](./assets/contribution-spectrum.svg)", "",
-        "![Distribution of upstream repository sizes](./assets/project-scale.svg)", "",
-        "![Monthly upstream merge counts](./assets/merged-pr-momentum.svg)", "", "</details>", "",
-        "[Live merged-PR query](" + SEARCH_URL + ") · [Verified snapshot](./metrics/upstream.json) · Counts, table and charts refresh together weekly."]
+    if imports:
+        lines += ["", "## Changes imported by maintainers", "",
+            "GitHub marks these PRs as closed because maintainers imported the changes directly. "
+            f"Including them brings the total to **{len(prs)+len(imports)} accepted contributions "
+            f"across {len(all_projects)} projects**.", ""]
+        for item in imports:
+            repo, n = item["repository"], item["number"]
+            lines.append(f"- [{repo} #{n}](https://github.com/{repo}/pull/{n}) — {item['description']} "
+                         f"([commit](https://github.com/{repo}/commit/{item['commit']})).")
+    lines += ["", "## Charts", "",
+        "![Merged PRs by upstream repository](../assets/contribution-spectrum.svg)", "",
+        "![Monthly upstream merge counts](../assets/merged-pr-momentum.svg)", "",
+        "<details>", "<summary>Repository sizes by star count</summary>", "",
+        "![Top ten upstream repositories by stars](../assets/upstream-impact.svg)", "",
+        "![Distribution of upstream repository sizes](../assets/project-scale.svg)", "", "</details>"]
     return "\n".join(lines) + "\n"
 
 
@@ -206,7 +214,8 @@ def main():
     args = parser.parse_args()
     data = json.loads(args.from_snapshot.read_text(encoding="utf-8")) if args.from_snapshot else collect()
     validate(data)
-    generated = section(data)
+    summary = profile_summary(data)
+    details = report(data)
     assets = charts(data)
     readme_path = Path("README.md")
     readme = readme_path.read_text(encoding="utf-8")
@@ -219,10 +228,10 @@ def main():
     Path("metrics").mkdir(exist_ok=True)
     Path("assets").mkdir(exist_ok=True)
     Path("metrics/upstream.json").write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    Path("metrics/upstream-section.md").write_text(generated, encoding="utf-8")
+    Path("metrics/upstream-section.md").write_text(details, encoding="utf-8")
     for name, content in assets.items():
         Path("assets", name).write_text(content, encoding="utf-8")
-    readme_path.write_text(before + start + "\n" + generated + end + after, encoding="utf-8")
+    readme_path.write_text(before + start + "\n" + summary + end + after, encoding="utf-8")
     print(f"Verified {len(data['pull_requests'])} merged PRs in {len(data['repositories'])} upstream projects")
 
 
