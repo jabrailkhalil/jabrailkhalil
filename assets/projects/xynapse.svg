@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="278" height="158" viewBox="0 0 278 158" role="img" aria-labelledby="name detail">
+  <title id="name">Xynapse</title>
+  <desc id="detail">An IDE where AI agents review each other’s plans before coding.</desc>
+  <defs>
+    <linearGradient id="tint" x1="0" x2="1" y1="0" y2="0.8">
+      <stop stop-color="#a887ff" stop-opacity=".16"/>
+      <stop offset=".95" stop-color="#a887ff" stop-opacity=".03"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+    .frame {fill:#fff;stroke:#dbe1ee}
+    .name {fill:#182544;font-size:18px;font-weight:700;letter-spacing:-.4px}
+    .description {fill:#3e4d68;font-size:14.5px}
+    .arrow {fill:#684ac5}
+    @media(prefers-color-scheme:dark) {
+      .frame {fill:#111427;stroke:#30384f}
+      .name {fill:#f4f6ff}
+      .description {fill:#c5cde3}
+      .arrow {fill:#d0b8ff}
+    }
+    @media(prefers-reduced-motion:no-preference) {
+      .spark {animation:shine 3.6s -1.2s ease-in-out infinite}
+      @keyframes shine {0%,65%,100%{opacity:.45} 78%{opacity:1} 92%{opacity:.35}}
+    }
+  </style>
+  <rect x="4.5" y="4.5" width="269" height="149" rx="13" class="frame"/>
+  <rect x="5" y="5" width="268" height="148" rx="12.5" fill="url(#tint)"/>
+  <g transform="translate(22 18) scale(2)" shape-rendering="crispEdges">
+    <path fill="#ae9cff" d="M26 0h1v1H26ZM26 1h1v1H26ZM24 2h2v1H24ZM27 2h2v1H27ZM3 3h24v1H3ZM26 4h1v1H26Z"/>
+    <path fill="#1b1b42" d="M3 2h21v1H3ZM2 3h1v1H2ZM1 4h1v1H1ZM27 4h1v1H27ZM1 5h1v1H1ZM27 5h1v1H27ZM1 6h1v1H1ZM27 6h1v1H27ZM1 7h27v1H1ZM1 8h1v1H1ZM27 8h1v1H27ZM1 9h1v1H1ZM23 9h1v1H23ZM27 9h1v1H27ZM1 10h1v1H1ZM22 10h1v1H22ZM24 10h1v1H24ZM27 10h1v1H27ZM1 11h1v1H1ZM22 11h1v1H22ZM24 11h1v1H24ZM27 11h1v1H27ZM1 12h1v1H1ZM21 12h1v1H21ZM25 12h1v1H25ZM27 12h1v1H27ZM1 13h1v1H1ZM19 13h2v1H19ZM26 13h2v1H26ZM1 14h1v1H1ZM18 14h1v1H18ZM28 14h1v1H28ZM1 15h1v1H1ZM19 15h2v1H19ZM26 15h2v1H26ZM1 16h1v1H1ZM21 16h1v1H21ZM25 16h1v1H25ZM27 16h1v1H27ZM1 17h1v1H1ZM22 17h1v1H22ZM24 17h1v1H24ZM27 17h1v1H27ZM1 18h1v1H1ZM22 18h1v1H22ZM24 18h1v1H24ZM27 18h1v1H27ZM1 19h1v1H1ZM23 19h1v1H23ZM27 19h1v1H27ZM2 20h1v1H2ZM26 20h1v1H26ZM3 21h23v1H3Z"/>
+    <path fill="#fff9e6" d="M26 2h1v1H26ZM23 12h1v1H23ZM22 13h3v1H22ZM20 14h7v1H20ZM22 15h3v1H22ZM23 16h1v1H23Z"/>
+    <path fill="#6c54d3" d="M2 4h24v1H2ZM2 5h1v1H2ZM5 5h1v1H5ZM8 5h1v1H8ZM11 5h16v1H11ZM2 6h25v1H2ZM2 8h1v1H2ZM26 8h1v1H26ZM2 9h1v1H2ZM26 9h1v1H26ZM2 10h1v1H2ZM26 10h1v1H26ZM2 11h1v1H2ZM26 11h1v1H26ZM2 12h1v1H2ZM26 12h1v1H26ZM2 13h1v1H2ZM2 14h1v1H2ZM2 15h1v1H2ZM2 16h1v1H2ZM26 16h1v1H26ZM2 17h1v1H2ZM26 17h1v1H26ZM2 18h1v1H2ZM26 18h1v1H26ZM2 19h1v1H2ZM26 19h1v1H26ZM3 20h23v1H3Z"/>
+    <path fill="#aefdce" d="M9 5h2v1H9ZM12 16h6v1H12ZM12 17h6v1H12Z"/>
+    <path fill="#f2577d" d="M3 5h2v1H3Z"/>
+    <path fill="#ffd55d" d="M6 5h2v1H6ZM23 10h1v1H23ZM23 11h1v1H23ZM22 12h1v1H22ZM24 12h1v1H24ZM21 13h1v1H21ZM25 13h1v1H25ZM19 14h1v1H19ZM27 14h1v1H27ZM21 15h1v1H21ZM25 15h1v1H25ZM22 16h1v1H22ZM24 16h1v1H24ZM23 17h1v1H23ZM23 18h1v1H23Z"/>
+    <path fill="#27306a" d="M3 8h23v1H3ZM3 9h20v1H3ZM24 9h2v1H24ZM3 10h3v1H3ZM7 10h15v1H7ZM25 10h1v1H25ZM3 11h3v1H3ZM8 11h14v1H8ZM25 11h1v1H25ZM3 12h4v1H3ZM9 12h12v1H9ZM3 13h5v1H3ZM10 13h9v1H10ZM3 14h4v1H3ZM9 14h9v1H9ZM3 15h3v1H3ZM8 15h11v1H8ZM3 16h3v1H3ZM7 16h5v1H7ZM18 16h3v1H18ZM3 17h9v1H3ZM18 17h4v1H18ZM25 17h1v1H25ZM3 18h19v1H3ZM25 18h1v1H25ZM3 19h20v1H3ZM24 19h2v1H24Z"/>
+    <path fill="#64e8fc" d="M6 10h1v1H6ZM6 11h2v1H6ZM7 12h2v1H7ZM8 13h2v1H8ZM7 14h2v1H7ZM6 15h2v1H6ZM6 16h1v1H6Z"/>
+  </g>
+  <g class="spark" fill="#a887ff">
+    <path d="M92 25h3v5h5v3h-5v5h-3v-5h-5v-3h5zM87 49h4v4h-4zM16 28h3v3h-3z"/>
+  </g>
+  <path class="arrow" d="M239 23h16v16h-3V28h-2v2h-2v2h-2v2h-2v2h-2v2h-2v2h-3v-3h2v-2h2v-2h2v-2h2v-2h2v-2h2v-1h-10z"/>
+  <text class="name" x="22" y="90">Xynapse</text>
+  <text class="description" x="22" y="115">An IDE where AI agents review<tspan x="22" y="135">each other’s plans before coding.</tspan></text>
+</svg>

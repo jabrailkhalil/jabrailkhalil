@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="278" height="158" viewBox="0 0 278 158" role="img" aria-labelledby="name detail">
+  <title id="name">Click’n’Translate</title>
+  <desc id="detail">Translate game dialogue as it changes, even offline.</desc>
+  <defs>
+    <linearGradient id="tint" x1="0" x2="1" y1="0" y2="0.8">
+      <stop stop-color="#609aff" stop-opacity=".16"/>
+      <stop offset=".95" stop-color="#609aff" stop-opacity=".03"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+    .frame {fill:#fff;stroke:#dbe1ee}
+    .name {fill:#182544;font-size:18px;font-weight:700;letter-spacing:-.4px}
+    .description {fill:#3e4d68;font-size:14.5px}
+    .arrow {fill:#1d59aa}
+    @media(prefers-color-scheme:dark) {
+      .frame {fill:#111427;stroke:#30384f}
+      .name {fill:#f4f6ff}
+      .description {fill:#c5cde3}
+      .arrow {fill:#b7d6ff}
+    }
+    @media(prefers-reduced-motion:no-preference) {
+      .spark {animation:shine 3.6s -0.6s ease-in-out infinite}
+      @keyframes shine {0%,65%,100%{opacity:.45} 78%{opacity:1} 92%{opacity:.35}}
+    }
+  </style>
+  <rect x="4.5" y="4.5" width="269" height="149" rx="13" class="frame"/>
+  <rect x="5" y="5" width="268" height="148" rx="12.5" fill="url(#tint)"/>
+  <g transform="translate(22 18) scale(2)" shape-rendering="crispEdges">
+    <path fill="#1b1b42" d="M2 2h14v1H2ZM1 3h1v1H1ZM16 3h1v1H16ZM0 4h1v1H0ZM17 4h1v1H17ZM0 5h1v1H0ZM17 5h1v1H17ZM0 6h1v1H0ZM17 6h1v1H17ZM0 7h1v1H0ZM14 7h14v1H14ZM0 8h1v1H0ZM13 8h1v1H13ZM28 8h1v1H28ZM0 9h1v1H0ZM12 9h1v1H12ZM29 9h1v1H29ZM0 10h1v1H0ZM12 10h1v1H12ZM29 10h1v1H29ZM0 11h1v1H0ZM12 11h1v1H12ZM29 11h1v1H29ZM0 12h1v1H0ZM12 12h1v1H12ZM29 12h1v1H29ZM0 13h1v1H0ZM12 13h1v1H12ZM29 13h1v1H29ZM1 14h1v1H1ZM12 14h1v1H12ZM29 14h1v1H29ZM2 15h11v1H2ZM29 15h1v1H29ZM4 16h1v1H4ZM6 16h2v1H6ZM12 16h1v1H12ZM29 16h1v1H29ZM4 17h3v1H4ZM12 17h1v1H12ZM29 17h1v1H29ZM4 18h2v1H4ZM12 18h1v1H12ZM29 18h1v1H29ZM13 19h1v1H13ZM28 19h1v1H28ZM14 20h14v1H14ZM22 21h2v1H22ZM25 21h1v1H25ZM23 22h3v1H23ZM24 23h2v1H24Z"/>
+    <path fill="#64e8fc" d="M2 3h14v1H2ZM1 4h1v1H1ZM1 5h1v1H1ZM1 6h1v1H1ZM1 7h1v1H1ZM1 8h1v1H1ZM1 9h1v1H1ZM1 10h1v1H1ZM5 16h1v1H5Z"/>
+    <path fill="#368df7" d="M2 4h15v1H2ZM2 5h5v1H2ZM10 5h7v1H10ZM2 6h4v1H2ZM8 6h1v1H8ZM11 6h6v1H11ZM2 7h3v1H2ZM7 7h3v1H7ZM12 7h2v1H12ZM2 8h3v1H2ZM7 8h3v1H7ZM12 8h1v1H12ZM2 9h3v1H2ZM2 10h3v1H2ZM7 10h3v1H7ZM1 11h4v1H1ZM7 11h3v1H7ZM2 12h10v1H2Z"/>
+    <path fill="#fff9e6" d="M7 5h3v1H7ZM6 6h2v1H6ZM9 6h2v1H9ZM5 7h2v1H5ZM10 7h2v1H10ZM5 8h2v1H5ZM10 8h2v1H10ZM5 9h7v1H5ZM5 10h2v1H5ZM10 10h2v1H10ZM20 10h2v1H20ZM5 11h2v1H5ZM10 11h2v1H10ZM16 11h10v1H16ZM18 12h1v1H18ZM23 12h1v1H23ZM18 13h2v1H18ZM22 13h2v1H22ZM19 14h4v1H19ZM20 15h2v1H20ZM18 16h2v1H18ZM22 16h2v1H22ZM16 17h2v1H16ZM24 17h2v1H24Z"/>
+    <path fill="#ae9cff" d="M14 8h14v1H14ZM13 9h1v1H13ZM13 10h1v1H13ZM13 11h1v1H13ZM13 12h1v1H13ZM13 13h1v1H13ZM13 14h1v1H13ZM13 15h1v1H13ZM24 21h1v1H24Z"/>
+    <path fill="#6c54d3" d="M14 9h15v1H14ZM14 10h6v1H14ZM22 10h7v1H22ZM14 11h2v1H14ZM26 11h3v1H26ZM14 12h4v1H14ZM19 12h4v1H19ZM24 12h5v1H24ZM14 13h4v1H14ZM20 13h2v1H20ZM24 13h5v1H24ZM14 14h5v1H14ZM23 14h6v1H23ZM14 15h6v1H14ZM22 15h7v1H22ZM13 16h5v1H13ZM20 16h2v1H20ZM24 16h5v1H24ZM13 17h3v1H13ZM18 17h6v1H18ZM26 17h3v1H26ZM14 18h14v1H14Z"/>
+    <path fill="#2273d4" d="M1 12h1v1H1ZM1 13h11v1H1ZM2 14h10v1H2Z"/>
+    <path fill="#5248ac" d="M13 18h1v1H13ZM28 18h1v1H28ZM14 19h14v1H14Z"/>
+  </g>
+  <g class="spark" fill="#609aff">
+    <path d="M92 25h3v5h5v3h-5v5h-3v-5h-5v-3h5zM87 49h4v4h-4zM16 28h3v3h-3z"/>
+  </g>
+  <path class="arrow" d="M239 23h16v16h-3V28h-2v2h-2v2h-2v2h-2v2h-2v2h-2v2h-3v-3h2v-2h2v-2h2v-2h2v-2h2v-2h2v-1h-10z"/>
+  <text class="name" x="22" y="90">Click’n’Translate</text>
+  <text class="description" x="22" y="115">Translate game dialogue as<tspan x="22" y="135">it changes, even offline.</tspan></text>
+</svg>

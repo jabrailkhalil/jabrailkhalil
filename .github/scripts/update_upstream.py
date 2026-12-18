@@ -8,11 +8,13 @@ from __future__ import annotations
 import argparse
 from collections import Counter
 from datetime import datetime
+from hashlib import sha256
 from html import escape
 import json
 import math
 import os
 from pathlib import Path
+from random import Random
 from urllib.parse import quote
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
@@ -116,6 +118,77 @@ def svg(title, description, subtitle, body, date, height):
 '''
 
 
+def skyline(data):
+    """Draw one building per upstream repository and light one window per merge."""
+    counts = Counter(pr["repository"] for pr in data["pull_requests"])
+    # Stable positions and window patterns keep the scene familiar between refreshes.
+    buildings = sorted(counts, key=lambda name: sha256(name.encode()).digest())
+    width = 18 * len(buildings)
+    height = max(112, 52 + 7 * math.ceil(max(counts.values()) / 3), width // 9)
+    rng = Random("jabrail-night")
+    parts = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="name detail">
+<title id="name">{len(buildings)} projects, {sum(counts.values())} merged pull requests</title>
+<desc id="detail">Each building represents an open source project. Each lit window represents a merged pull request.</desc>
+<defs>
+  <linearGradient id="sky" x2="0" y2="1">
+    <stop stop-color="#16185a"/><stop offset=".35" stop-color="#443792"/>
+    <stop offset=".60" stop-color="#bc5f93"/><stop offset=".78" stop-color="#ffac69"/>
+  </linearGradient>
+  <path id="star" d="M-1 -3h2v2h2v2h-2v2h-2v-2h-2v-2h2Z"/>
+</defs>
+<style>
+  @media (prefers-reduced-motion: no-preference) {{
+    .twinkle {{ animation: glow 5s ease-in-out infinite alternate }}
+    @keyframes glow {{ from {{ opacity: .4 }} to {{ opacity: 1 }} }}
+  }}
+</style>
+<rect width="{width}" height="{height}" fill="url(#sky)"/>''']
+
+    def rect(x, y, w, h, color):
+        return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{color}"/>'
+
+    parts.append('<g fill="#fff3cf" class="twinkle">')
+    for _ in range(max(1, width // 20)):
+        x, y = rng.randrange(4, width - 4), rng.randrange(6, height // 2)
+        parts.append(f'<use href="#star" x="{x}" y="{y}"/>' if rng.random() < .18
+                     else rect(x, y, 2, 2, "#fce2cf"))
+    parts.append('</g>')
+    parts.append(f'<path fill="#fff3be" transform="translate({width//2 - 9} 12)" '
+                 'd="M6 0h8v2h4v4h2v8h-2v4h-4v2H6v-2H2v-4h5v-2h4V8h2V4h-3V2H6Z"/>')
+    for baseline, color in [(0.56, "#724685"), (0.66, "#413879"), (0.75, "#302965")]:
+        y = int(height * baseline)
+        ridge = [f'M0 {height}']
+        for x in range(0, width + 6, 6):
+            y += rng.choice([-3, -2, 0, 2, 3])
+            y = min(int(height * baseline) + 10, max(int(height * baseline) - 10, y))
+            ridge.append(f'V{y}H{x+6}')
+        parts.append(f'<path fill="{color}" d="{"".join(ridge)}V{height}Z"/>')
+
+    blocks = [("#26255e", "#534081"), ("#16184a", "#3c3575"),
+              ("#222961", "#48488e"), ("#10183e", "#342c6a")]
+    for index, name in enumerate(buildings):
+        rng = Random(name)
+        n = counts[name]
+        floors = math.ceil(n / 3) + rng.randint(2, 5)
+        x, y = 18 * index + 1, height - 7 * floors - 6
+        wall, edge = rng.choice(blocks)
+        parts.append(f'<g><title>{escape(name)} · {n}</title>')
+        parts.append(rect(x, y, 16, height - y, wall))
+        parts.append(rect(x, y, 2, height - y, edge))
+        parts.append(rect(x, y, 16, 2, edge))
+        if rng.random() < .55:
+            parts.append(rect(x + 3, y - 5, 9, 5, wall))
+            if rng.random() < .55:
+                parts.append(rect(x + 6, y - 11, 2, 6, wall))
+        lights = set(rng.sample(range(3 * floors), n))
+        for pos in range(3 * floors):
+            shade = rng.choice(("#ffe28b", "#ffae6e", "#fff2bc")) if pos in lights else "#383872"
+            parts.append(rect(x + 3 + pos % 3 * 4, y + 4 + pos // 3 * 7, 3, 4, shade))
+        parts.append('</g>')
+    parts.append(rect(0, height - 3, width, 3, "#111336"))
+    return "\n".join(parts) + "\n</svg>\n"
+
+
 def charts(data):
     prs, repos = data["pull_requests"], data["repositories"]
     date = data["verified_on"]
@@ -167,12 +240,15 @@ def charts(data):
         "GitHub-recorded upstream PR merges by calendar month (UTC).",
         "Monthly merge counts · current month is partial · UTC timestamps",
         body, date, 185+44*len(months))
+    result["skyline.svg"] = skyline(data)
     return result
 
 
 def profile_summary(data):
     prs, repos = data["pull_requests"], data["repositories"]
-    return f"[{len(prs)} merged PRs across {len(repos)} projects →](./metrics/upstream-section.md)\n"
+    return ('  <a href="./metrics/upstream-section.md"><strong>'
+            f'{len(prs)} merged PRs across {len(repos)} projects</strong></a>, '
+            'including JAX, Optax and Qwen Code.\n')
 
 
 def report(data):

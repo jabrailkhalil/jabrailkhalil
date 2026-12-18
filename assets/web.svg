@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="102" height="31" viewBox="0 0 102 31">
+  <title>clickn.dev</title>
+  <style>
+    svg {color:#5938b1}
+    rect {fill:currentColor;fill-opacity:.09;stroke:currentColor;stroke-opacity:.19}
+    @media(prefers-color-scheme: dark) {svg {color:#c4afff}}
+  </style>
+  <rect x="1" y="1" rx="8" width="100" height="29"/>
+  <g transform="translate(11 8) scale(1.45)"><path fill="currentColor" fill-rule="evenodd" d="M3 0H7V1H9V3H10V7H9V9H7V10H3V9H1V7H0V3H1V1H3ZM1 4H3V2H2V3H1ZM4 2V4H6V2H5V1H5V2ZM7 2V4H9V3H8V2ZM1 5V7H2V8H3V5ZM4 5V8H5V9H5V8H6V5ZM7 5V8H8V7H9V5Z"/></g>
+  <text fill="currentColor" x="32" y="20.5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-weight="600" font-size="13.5">clickn.dev</text>
+</svg>

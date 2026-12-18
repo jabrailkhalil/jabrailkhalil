@@ -1,34 +1,45 @@
-# Hi, I’m Jabrail
+<p align="center">
+  <a href="https://clickn.dev/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/studio-night.webp">
+      <img width="100%" src="./assets/studio-day.webp" alt="Jabrail — a developer’s desk overlooking a mountain valley, with Softbeam on the monitor and a numerical mesh on the laptop">
+    </picture>
+  </a>
+</p>
 
-<img align="right" width="27%" src="./assets/membrane.svg" alt="The (2, 2) vibration mode of a square membrane">
+<h3 align="center">Software engineer &nbsp;·&nbsp; AI tools &amp; numerical computing</h3>
 
-I build **desktop apps** and **AI coding tools**.<br>
-I also track down numerical bugs in machine learning libraries.
-
-M.Sc. in Applied Mathematics and Computer Science · HSE University
-
-[clickn.dev](https://clickn.dev/) · [Research notes](https://github.com/jabrailkhalil/jax-reliability-notes) · [Telegram](https://t.me/jabrail_digital)
-
-## Open source
-
-**JAX** — I extended [`eigh`](https://github.com/jax-ml/jax/pull/41162) to solve [all three types](https://github.com/jax-ml/jax/pull/41197) of generalized Hermitian eigenproblems with automatic differentiation.
-
-**Optax** — I [fixed gradient clipping](https://github.com/google-deepmind/optax/pull/1815) at zero updates. The forward pass was correct, but backpropagation returned `NaN`.
-
-**Qwen Code** — I built the [Android development shell](https://github.com/QwenLM/qwen-code/pull/11722) and added [encrypted connection profiles](https://github.com/QwenLM/qwen-code/pull/12121).
-
+<p align="center">
+  M.Sc. in Applied Mathematics and Computer Science · HSE University<br>
 <!-- UPSTREAM:START -->
-[88 merged PRs across 48 projects →](./metrics/upstream-section.md)
+  <a href="./metrics/upstream-section.md"><strong>88 merged PRs across 48 projects</strong></a>, including JAX, Optax and Qwen Code.
 <!-- UPSTREAM:END -->
+</p>
 
-## Projects
+<p align="center">
+  <a href="https://clickn.dev/"><img src="./assets/web.svg" alt="clickn.dev"></a>
+  <a href="https://t.me/jabrail_digital"><img src="./assets/telegram.svg" alt="Telegram"></a>
+  <a href="https://orcid.org/0009-0002-2391-692X"><img src="./assets/orcid.svg" alt="ORCID"></a>
+</p>
 
-**[Softbeam](https://github.com/jabrailkhalil/Softbeam)** turns the edges of your screen into a ring light for video calls. It fades around your cursor.
+<h3 align="center">Projects &amp; research</h3>
 
-**[Click’n’Translate](https://github.com/jabrailkhalil/clickntranslate)** uses OCR to translate game dialogue as it changes, even offline.
+<p align="center">
+  <a href="https://github.com/jabrailkhalil/Softbeam"><img width="278" src="./assets/projects/softbeam.svg" alt="Softbeam — Turn your screen into a ring light for calls on Windows and macOS."></a>
+  <a href="https://github.com/jabrailkhalil/clickntranslate"><img width="278" src="./assets/projects/clickntranslate.svg" alt="Click’n’Translate — Translate game dialogue as it changes, even offline."></a>
+  <a href="https://github.com/jabrailkhalil/xynapse"><img width="278" src="./assets/projects/xynapse.svg" alt="Xynapse — An IDE where AI agents review each other’s plans before coding."></a>
+  <a href="https://github.com/jabrailkhalil/MeshGridStudio"><img width="278" src="./assets/projects/meshgridstudio.svg" alt="Mesh Grid Studio — Compare three ways to build structured 2D and 3D meshes."></a>
+  <a href="https://github.com/jabrailkhalil/clickngoal"><img width="278" src="./assets/projects/clickngoal.svg" alt="clickngoal — Keep a daily journal with people working toward similar goals."></a>
+  <a href="https://github.com/jabrailkhalil/jax-reliability-notes"><img width="278" src="./assets/projects/jax-reliability-notes.svg" alt="JAX Reliability Notes — Reproduce numerical bugs and test fixes against the math."></a>
+</p>
 
-**[Xynapse](https://github.com/jabrailkhalil/xynapse)** is an IDE where AI agents propose and critique plans before editing code.
+<h3 align="center">Open source</h3>
 
-**[Mesh Grid Studio](https://github.com/jabrailkhalil/MeshGridStudio)** compares three methods for generating structured meshes in 2D and 3D.
+- **JAX** · I added [generalized Hermitian eigenproblems](https://github.com/jax-ml/jax/pull/41162) to `eigh`, with gradients for [all three problem types](https://github.com/jax-ml/jax/pull/41197).
+- **Optax** · I [fixed gradient clipping](https://github.com/google-deepmind/optax/pull/1815) when a zero update gave the correct value but a `NaN` gradient.
+- **Qwen Code** · I built the [Android development shell](https://github.com/QwenLM/qwen-code/pull/11722) and added [encrypted connection profiles](https://github.com/QwenLM/qwen-code/pull/12121).
 
-**[clickngoal](https://github.com/jabrailkhalil/clickngoal)** lets you share a daily progress journal with people working toward similar goals.
+<p align="center">
+  <a href="./metrics/upstream-section.md"><img width="100%" src="./assets/skyline.svg" alt="My open source contributions by project. Open the full list of merged pull requests."></a><br>
+  <sub>Each building is a project. Each lit window is a merged pull request.</sub>
+</p>
