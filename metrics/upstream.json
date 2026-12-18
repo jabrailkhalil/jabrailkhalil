@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "verified_on": "2026-12-14",
+  "verified_on": "2026-12-18",
   "username": "jabrailkhalil",
   "query": "is:pr author:jabrailkhalil is:merged -user:jabrailkhalil",
   "pull_requests": [
@@ -625,27 +625,27 @@
     {
       "name": "1andrevich/Re-filter-lists",
       "url": "https://github.com/1andrevich/Re-filter-lists",
-      "stars": 1377
+      "stars": 1379
     },
     {
       "name": "AcademySoftwareFoundation/MaterialX",
       "url": "https://github.com/AcademySoftwareFoundation/MaterialX",
-      "stars": 2329
+      "stars": 2334
     },
     {
       "name": "Agenta-AI/agenta",
       "url": "https://github.com/Agenta-AI/agenta",
-      "stars": 4992
+      "stars": 5000
     },
     {
       "name": "Bionus/imgbrd-grabber",
       "url": "https://github.com/Bionus/imgbrd-grabber",
-      "stars": 3248
+      "stars": 3254
     },
     {
       "name": "HKUDS/LightRAG",
       "url": "https://github.com/HKUDS/LightRAG",
-      "stars": 41173
+      "stars": 41222
     },
     {
       "name": "IzanVil/datasemver",
@@ -655,62 +655,62 @@
     {
       "name": "JqyModi/codex-multi-launcher",
       "url": "https://github.com/JqyModi/codex-multi-launcher",
-      "stars": 172
+      "stars": 176
     },
     {
       "name": "ONEARMY/community-platform",
       "url": "https://github.com/ONEARMY/community-platform",
-      "stars": 1411
+      "stars": 1416
     },
     {
       "name": "OpenHands/OpenHands",
       "url": "https://github.com/OpenHands/OpenHands",
-      "stars": 95550
+      "stars": 95828
     },
     {
       "name": "QwenLM/qwen-code",
       "url": "https://github.com/QwenLM/qwen-code",
-      "stars": 31383
+      "stars": 31462
     },
     {
       "name": "TheAlgorithms/Python",
       "url": "https://github.com/TheAlgorithms/Python",
-      "stars": 226811
+      "stars": 226865
     },
     {
       "name": "apache/arrow-rs",
       "url": "https://github.com/apache/arrow-rs",
-      "stars": 3694
+      "stars": 3696
     },
     {
       "name": "apache/nullaway",
       "url": "https://github.com/apache/nullaway",
-      "stars": 4144
+      "stars": 4153
     },
     {
       "name": "clastix/kamaji",
       "url": "https://github.com/clastix/kamaji",
-      "stars": 2115
+      "stars": 2119
     },
     {
       "name": "dllm-labs/mojo-dllm",
       "url": "https://github.com/dllm-labs/mojo-dllm",
-      "stars": 620
+      "stars": 625
     },
     {
       "name": "finos/FDC3",
       "url": "https://github.com/finos/FDC3",
-      "stars": 277
+      "stars": 278
     },
     {
       "name": "firebase/superstatic",
       "url": "https://github.com/firebase/superstatic",
-      "stars": 1113
+      "stars": 1114
     },
     {
       "name": "future-agi/traceAI",
       "url": "https://github.com/future-agi/traceAI",
-      "stars": 272
+      "stars": 275
     },
     {
       "name": "genkit-ai/genkit-python",
@@ -725,27 +725,27 @@
     {
       "name": "gofiber/fiber",
       "url": "https://github.com/gofiber/fiber",
-      "stars": 40438
+      "stars": 41087
     },
     {
       "name": "google-deepmind/optax",
       "url": "https://github.com/google-deepmind/optax",
-      "stars": 2386
+      "stars": 2389
     },
     {
       "name": "google/adk-go",
       "url": "https://github.com/google/adk-go",
-      "stars": 9093
+      "stars": 9103
     },
     {
       "name": "google/benchmark",
       "url": "https://github.com/google/benchmark",
-      "stars": 10571
+      "stars": 10578
     },
     {
       "name": "google/pprof",
       "url": "https://github.com/google/pprof",
-      "stars": 9340
+      "stars": 9345
     },
     {
       "name": "guillermomolina/protos",
@@ -755,12 +755,12 @@
     {
       "name": "internetarchive/openlibrary",
       "url": "https://github.com/internetarchive/openlibrary",
-      "stars": 7022
+      "stars": 7033
     },
     {
       "name": "jax-ml/jax",
       "url": "https://github.com/jax-ml/jax",
-      "stars": 36784
+      "stars": 36805
     },
     {
       "name": "junixlabs/traceos",
@@ -770,7 +770,7 @@
     {
       "name": "jzjzzzzzzz/agent-me",
       "url": "https://github.com/jzjzzzzzzz/agent-me",
-      "stars": 636
+      "stars": 607
     },
     {
       "name": "kroxylicious/kroxylicious",
@@ -780,62 +780,62 @@
     {
       "name": "lacs-project/sysknife",
       "url": "https://github.com/lacs-project/sysknife",
-      "stars": 382
+      "stars": 370
     },
     {
       "name": "libredb/libredb-studio",
       "url": "https://github.com/libredb/libredb-studio",
-      "stars": 1412
+      "stars": 1420
     },
     {
       "name": "marmelab/react-admin",
       "url": "https://github.com/marmelab/react-admin",
-      "stars": 27028
+      "stars": 27031
     },
     {
       "name": "nexmoe/VidBee",
       "url": "https://github.com/nexmoe/VidBee",
-      "stars": 11332
+      "stars": 11346
     },
     {
       "name": "nexmoe/vscode-monitor-pro",
       "url": "https://github.com/nexmoe/vscode-monitor-pro",
-      "stars": 224
+      "stars": 223
     },
     {
       "name": "oppia/oppia-android",
       "url": "https://github.com/oppia/oppia-android",
-      "stars": 425
+      "stars": 426
     },
     {
       "name": "orka-agents/orka",
       "url": "https://github.com/orka-agents/orka",
-      "stars": 53
+      "stars": 55
     },
     {
       "name": "orval-labs/orval",
       "url": "https://github.com/orval-labs/orval",
-      "stars": 6701
+      "stars": 6711
     },
     {
       "name": "puppeteer/puppeteer",
       "url": "https://github.com/puppeteer/puppeteer",
-      "stars": 95961
+      "stars": 95965
     },
     {
       "name": "pyro-ppl/numpyro",
       "url": "https://github.com/pyro-ppl/numpyro",
-      "stars": 2793
+      "stars": 2798
     },
     {
       "name": "roboflow/supervision",
       "url": "https://github.com/roboflow/supervision",
-      "stars": 52050
+      "stars": 52115
     },
     {
       "name": "slidevjs/slidev",
       "url": "https://github.com/slidevjs/slidev",
-      "stars": 49849
+      "stars": 49880
     },
     {
       "name": "soft-track/soft-track",
@@ -850,17 +850,17 @@
     {
       "name": "valyala/fasthttp",
       "url": "https://github.com/valyala/fasthttp",
-      "stars": 23530
+      "stars": 23532
     },
     {
       "name": "vyncint/termlens",
       "url": "https://github.com/vyncint/termlens",
-      "stars": 31
+      "stars": 32
     },
     {
       "name": "xberg-io/html-to-markdown",
       "url": "https://github.com/xberg-io/html-to-markdown",
-      "stars": 901
+      "stars": 906
     }
   ]
 }

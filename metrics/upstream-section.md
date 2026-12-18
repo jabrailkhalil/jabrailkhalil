@@ -1,6 +1,6 @@
 # Open source contributions
 
-**88 merged pull requests across 48 projects** as of 14 December 2026.
+**88 merged pull requests across 48 projects** as of 18 December 2026.
 
 [GitHub search](https://github.com/search?q=is%3Apr%20author%3Ajabrailkhalil%20is%3Amerged%20-user%3Ajabrailkhalil&type=pullrequests) · [Weekly snapshot](./upstream.json) · [Charts](#charts)
 
@@ -8,15 +8,15 @@ The table covers merges outside my own repositories. Star counts reflect the sam
 
 | Project | Stars | Merged PRs |
 | --- | ---: | --- |
-| [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) | 226.8k ⭐ | [#15228](https://github.com/TheAlgorithms/Python/pull/15228) |
+| [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) | 226.9k ⭐ | [#15228](https://github.com/TheAlgorithms/Python/pull/15228) |
 | [puppeteer/puppeteer](https://github.com/puppeteer/puppeteer) | 96.0k ⭐ | [#15445](https://github.com/puppeteer/puppeteer/pull/15445) |
-| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 95.5k ⭐ | [#17152](https://github.com/OpenHands/OpenHands/pull/17152) |
-| [roboflow/supervision](https://github.com/roboflow/supervision) | 52.0k ⭐ | [#2557](https://github.com/roboflow/supervision/pull/2557) |
-| [slidevjs/slidev](https://github.com/slidevjs/slidev) | 49.8k ⭐ | [#2739](https://github.com/slidevjs/slidev/pull/2739) |
+| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 95.8k ⭐ | [#17152](https://github.com/OpenHands/OpenHands/pull/17152) |
+| [roboflow/supervision](https://github.com/roboflow/supervision) | 52.1k ⭐ | [#2557](https://github.com/roboflow/supervision/pull/2557) |
+| [slidevjs/slidev](https://github.com/slidevjs/slidev) | 49.9k ⭐ | [#2739](https://github.com/slidevjs/slidev/pull/2739) |
 | [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | 41.2k ⭐ | [#3905](https://github.com/HKUDS/LightRAG/pull/3905) |
-| [gofiber/fiber](https://github.com/gofiber/fiber) | 40.4k ⭐ | [#4721](https://github.com/gofiber/fiber/pull/4721) |
+| [gofiber/fiber](https://github.com/gofiber/fiber) | 41.1k ⭐ | [#4721](https://github.com/gofiber/fiber/pull/4721) |
 | [jax-ml/jax](https://github.com/jax-ml/jax) | 36.8k ⭐ | [#41156](https://github.com/jax-ml/jax/pull/41156), [#41162](https://github.com/jax-ml/jax/pull/41162), [#41197](https://github.com/jax-ml/jax/pull/41197) |
-| [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) | 31.4k ⭐ | [#11722](https://github.com/QwenLM/qwen-code/pull/11722), [#12121](https://github.com/QwenLM/qwen-code/pull/12121), [#12126](https://github.com/QwenLM/qwen-code/pull/12126), [#12127](https://github.com/QwenLM/qwen-code/pull/12127), [#12129](https://github.com/QwenLM/qwen-code/pull/12129), [#12247](https://github.com/QwenLM/qwen-code/pull/12247), [#12963](https://github.com/QwenLM/qwen-code/pull/12963), [#13147](https://github.com/QwenLM/qwen-code/pull/13147), [#13170](https://github.com/QwenLM/qwen-code/pull/13170), [#13176](https://github.com/QwenLM/qwen-code/pull/13176), [#13278](https://github.com/QwenLM/qwen-code/pull/13278), [#13337](https://github.com/QwenLM/qwen-code/pull/13337), [#14937](https://github.com/QwenLM/qwen-code/pull/14937), [#15368](https://github.com/QwenLM/qwen-code/pull/15368), [#15482](https://github.com/QwenLM/qwen-code/pull/15482), [#15518](https://github.com/QwenLM/qwen-code/pull/15518) |
+| [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) | 31.5k ⭐ | [#11722](https://github.com/QwenLM/qwen-code/pull/11722), [#12121](https://github.com/QwenLM/qwen-code/pull/12121), [#12126](https://github.com/QwenLM/qwen-code/pull/12126), [#12127](https://github.com/QwenLM/qwen-code/pull/12127), [#12129](https://github.com/QwenLM/qwen-code/pull/12129), [#12247](https://github.com/QwenLM/qwen-code/pull/12247), [#12963](https://github.com/QwenLM/qwen-code/pull/12963), [#13147](https://github.com/QwenLM/qwen-code/pull/13147), [#13170](https://github.com/QwenLM/qwen-code/pull/13170), [#13176](https://github.com/QwenLM/qwen-code/pull/13176), [#13278](https://github.com/QwenLM/qwen-code/pull/13278), [#13337](https://github.com/QwenLM/qwen-code/pull/13337), [#14937](https://github.com/QwenLM/qwen-code/pull/14937), [#15368](https://github.com/QwenLM/qwen-code/pull/15368), [#15482](https://github.com/QwenLM/qwen-code/pull/15482), [#15518](https://github.com/QwenLM/qwen-code/pull/15518) |
 | [marmelab/react-admin](https://github.com/marmelab/react-admin) | 27.0k ⭐ | [#11367](https://github.com/marmelab/react-admin/pull/11367) |
 | [valyala/fasthttp](https://github.com/valyala/fasthttp) | 23.5k ⭐ | [#2479](https://github.com/valyala/fasthttp/pull/2479) |
 | [nexmoe/VidBee](https://github.com/nexmoe/VidBee) | 11.3k ⭐ | [#469](https://github.com/nexmoe/VidBee/pull/469) |
@@ -26,9 +26,9 @@ The table covers merges outside my own repositories. Star counts reflect the sam
 | [internetarchive/openlibrary](https://github.com/internetarchive/openlibrary) | 7.0k ⭐ | [#13598](https://github.com/internetarchive/openlibrary/pull/13598) |
 | [orval-labs/orval](https://github.com/orval-labs/orval) | 6.7k ⭐ | [#4074](https://github.com/orval-labs/orval/pull/4074) |
 | [Agenta-AI/agenta](https://github.com/Agenta-AI/agenta) | 5.0k ⭐ | [#6693](https://github.com/Agenta-AI/agenta/pull/6693) |
-| [apache/nullaway](https://github.com/apache/nullaway) | 4.1k ⭐ | [#1839](https://github.com/apache/nullaway/pull/1839) |
+| [apache/nullaway](https://github.com/apache/nullaway) | 4.2k ⭐ | [#1839](https://github.com/apache/nullaway/pull/1839) |
 | [apache/arrow-rs](https://github.com/apache/arrow-rs) | 3.7k ⭐ | [#11053](https://github.com/apache/arrow-rs/pull/11053), [#11320](https://github.com/apache/arrow-rs/pull/11320) |
-| [Bionus/imgbrd-grabber](https://github.com/Bionus/imgbrd-grabber) | 3.2k ⭐ | [#3697](https://github.com/Bionus/imgbrd-grabber/pull/3697), [#3700](https://github.com/Bionus/imgbrd-grabber/pull/3700), [#3701](https://github.com/Bionus/imgbrd-grabber/pull/3701), [#3706](https://github.com/Bionus/imgbrd-grabber/pull/3706), [#3709](https://github.com/Bionus/imgbrd-grabber/pull/3709), [#3711](https://github.com/Bionus/imgbrd-grabber/pull/3711) |
+| [Bionus/imgbrd-grabber](https://github.com/Bionus/imgbrd-grabber) | 3.3k ⭐ | [#3697](https://github.com/Bionus/imgbrd-grabber/pull/3697), [#3700](https://github.com/Bionus/imgbrd-grabber/pull/3700), [#3701](https://github.com/Bionus/imgbrd-grabber/pull/3701), [#3706](https://github.com/Bionus/imgbrd-grabber/pull/3706), [#3709](https://github.com/Bionus/imgbrd-grabber/pull/3709), [#3711](https://github.com/Bionus/imgbrd-grabber/pull/3711) |
 | [pyro-ppl/numpyro](https://github.com/pyro-ppl/numpyro) | 2.8k ⭐ | [#2266](https://github.com/pyro-ppl/numpyro/pull/2266), [#2323](https://github.com/pyro-ppl/numpyro/pull/2323) |
 | [google-deepmind/optax](https://github.com/google-deepmind/optax) | 2.4k ⭐ | [#1815](https://github.com/google-deepmind/optax/pull/1815) |
 | [AcademySoftwareFoundation/MaterialX](https://github.com/AcademySoftwareFoundation/MaterialX) | 2.3k ⭐ | [#3065](https://github.com/AcademySoftwareFoundation/MaterialX/pull/3065) |
@@ -37,18 +37,18 @@ The table covers merges outside my own repositories. Star counts reflect the sam
 | [ONEARMY/community-platform](https://github.com/ONEARMY/community-platform) | 1.4k ⭐ | [#4887](https://github.com/ONEARMY/community-platform/pull/4887) |
 | [1andrevich/Re-filter-lists](https://github.com/1andrevich/Re-filter-lists) | 1.4k ⭐ | [#437](https://github.com/1andrevich/Re-filter-lists/pull/437) |
 | [firebase/superstatic](https://github.com/firebase/superstatic) | 1.1k ⭐ | [#593](https://github.com/firebase/superstatic/pull/593) |
-| [xberg-io/html-to-markdown](https://github.com/xberg-io/html-to-markdown) | 901 ⭐ | [#482](https://github.com/xberg-io/html-to-markdown/pull/482) |
-| [jzjzzzzzzz/agent-me](https://github.com/jzjzzzzzzz/agent-me) | 636 ⭐ | [#133](https://github.com/jzjzzzzzzz/agent-me/pull/133) |
-| [dllm-labs/mojo-dllm](https://github.com/dllm-labs/mojo-dllm) | 620 ⭐ | [#310](https://github.com/dllm-labs/mojo-dllm/pull/310) |
-| [oppia/oppia-android](https://github.com/oppia/oppia-android) | 425 ⭐ | [#6444](https://github.com/oppia/oppia-android/pull/6444) |
-| [lacs-project/sysknife](https://github.com/lacs-project/sysknife) | 382 ⭐ | [#422](https://github.com/lacs-project/sysknife/pull/422), [#695](https://github.com/lacs-project/sysknife/pull/695) |
+| [xberg-io/html-to-markdown](https://github.com/xberg-io/html-to-markdown) | 906 ⭐ | [#482](https://github.com/xberg-io/html-to-markdown/pull/482) |
+| [dllm-labs/mojo-dllm](https://github.com/dllm-labs/mojo-dllm) | 625 ⭐ | [#310](https://github.com/dllm-labs/mojo-dllm/pull/310) |
+| [jzjzzzzzzz/agent-me](https://github.com/jzjzzzzzzz/agent-me) | 607 ⭐ | [#133](https://github.com/jzjzzzzzzz/agent-me/pull/133) |
+| [oppia/oppia-android](https://github.com/oppia/oppia-android) | 426 ⭐ | [#6444](https://github.com/oppia/oppia-android/pull/6444) |
+| [lacs-project/sysknife](https://github.com/lacs-project/sysknife) | 370 ⭐ | [#422](https://github.com/lacs-project/sysknife/pull/422), [#695](https://github.com/lacs-project/sysknife/pull/695) |
 | [kroxylicious/kroxylicious](https://github.com/kroxylicious/kroxylicious) | 338 ⭐ | [#4890](https://github.com/kroxylicious/kroxylicious/pull/4890) |
-| [finos/FDC3](https://github.com/finos/FDC3) | 277 ⭐ | [#2199](https://github.com/finos/FDC3/pull/2199) |
-| [future-agi/traceAI](https://github.com/future-agi/traceAI) | 272 ⭐ | [#276](https://github.com/future-agi/traceAI/pull/276), [#280](https://github.com/future-agi/traceAI/pull/280) |
-| [nexmoe/vscode-monitor-pro](https://github.com/nexmoe/vscode-monitor-pro) | 224 ⭐ | [#482](https://github.com/nexmoe/vscode-monitor-pro/pull/482) |
-| [JqyModi/codex-multi-launcher](https://github.com/JqyModi/codex-multi-launcher) | 172 ⭐ | [#19](https://github.com/JqyModi/codex-multi-launcher/pull/19) |
-| [orka-agents/orka](https://github.com/orka-agents/orka) | 53 ⭐ | [#528](https://github.com/orka-agents/orka/pull/528), [#531](https://github.com/orka-agents/orka/pull/531), [#532](https://github.com/orka-agents/orka/pull/532), [#534](https://github.com/orka-agents/orka/pull/534), [#535](https://github.com/orka-agents/orka/pull/535), [#536](https://github.com/orka-agents/orka/pull/536), [#537](https://github.com/orka-agents/orka/pull/537), [#538](https://github.com/orka-agents/orka/pull/538) |
-| [vyncint/termlens](https://github.com/vyncint/termlens) | 31 ⭐ | [#321](https://github.com/vyncint/termlens/pull/321) |
+| [finos/FDC3](https://github.com/finos/FDC3) | 278 ⭐ | [#2199](https://github.com/finos/FDC3/pull/2199) |
+| [future-agi/traceAI](https://github.com/future-agi/traceAI) | 275 ⭐ | [#276](https://github.com/future-agi/traceAI/pull/276), [#280](https://github.com/future-agi/traceAI/pull/280) |
+| [nexmoe/vscode-monitor-pro](https://github.com/nexmoe/vscode-monitor-pro) | 223 ⭐ | [#482](https://github.com/nexmoe/vscode-monitor-pro/pull/482) |
+| [JqyModi/codex-multi-launcher](https://github.com/JqyModi/codex-multi-launcher) | 176 ⭐ | [#19](https://github.com/JqyModi/codex-multi-launcher/pull/19) |
+| [orka-agents/orka](https://github.com/orka-agents/orka) | 55 ⭐ | [#528](https://github.com/orka-agents/orka/pull/528), [#531](https://github.com/orka-agents/orka/pull/531), [#532](https://github.com/orka-agents/orka/pull/532), [#534](https://github.com/orka-agents/orka/pull/534), [#535](https://github.com/orka-agents/orka/pull/535), [#536](https://github.com/orka-agents/orka/pull/536), [#537](https://github.com/orka-agents/orka/pull/537), [#538](https://github.com/orka-agents/orka/pull/538) |
+| [vyncint/termlens](https://github.com/vyncint/termlens) | 32 ⭐ | [#321](https://github.com/vyncint/termlens/pull/321) |
 | [soft-track/soft-track](https://github.com/soft-track/soft-track) | 17 ⭐ | [#59](https://github.com/soft-track/soft-track/pull/59) |
 | [genkit-ai/genkit-python](https://github.com/genkit-ai/genkit-python) | 16 ⭐ | [#166](https://github.com/genkit-ai/genkit-python/pull/166) |
 | [getsotto/sotto-action](https://github.com/getsotto/sotto-action) | 10 ⭐ | [#25](https://github.com/getsotto/sotto-action/pull/25) |
