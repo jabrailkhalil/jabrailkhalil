@@ -39,7 +39,7 @@ The table covers merges outside my own repositories. Star counts reflect the sam
 | [firebase/superstatic](https://github.com/firebase/superstatic) | 1.1k ⭐ | [#593](https://github.com/firebase/superstatic/pull/593) |
 | [xberg-io/html-to-markdown](https://github.com/xberg-io/html-to-markdown) | 906 ⭐ | [#482](https://github.com/xberg-io/html-to-markdown/pull/482) |
 | [dllm-labs/mojo-dllm](https://github.com/dllm-labs/mojo-dllm) | 625 ⭐ | [#310](https://github.com/dllm-labs/mojo-dllm/pull/310) |
-| [jzjzzzzzzz/agent-me](https://github.com/jzjzzzzzzz/agent-me) | 607 ⭐ | [#133](https://github.com/jzjzzzzzzz/agent-me/pull/133) |
+| [jzjzzzzzzz/agent-me](https://github.com/jzjzzzzzzz/agent-me) | 608 ⭐ | [#133](https://github.com/jzjzzzzzzz/agent-me/pull/133) |
 | [oppia/oppia-android](https://github.com/oppia/oppia-android) | 426 ⭐ | [#6444](https://github.com/oppia/oppia-android/pull/6444) |
 | [lacs-project/sysknife](https://github.com/lacs-project/sysknife) | 370 ⭐ | [#422](https://github.com/lacs-project/sysknife/pull/422), [#695](https://github.com/lacs-project/sysknife/pull/695) |
 | [kroxylicious/kroxylicious](https://github.com/kroxylicious/kroxylicious) | 338 ⭐ | [#4890](https://github.com/kroxylicious/kroxylicious/pull/4890) |
