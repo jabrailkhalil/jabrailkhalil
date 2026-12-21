@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "verified_on": "2026-12-18",
+  "verified_on": "2026-12-21",
   "username": "jabrailkhalil",
   "query": "is:pr author:jabrailkhalil is:merged -user:jabrailkhalil",
   "pull_requests": [
@@ -250,6 +250,13 @@
       "merged_at": "2026-09-12T08:16:15Z"
     },
     {
+      "repository": "deer-flow/deerflow-extension-notebook-preview",
+      "number": 2,
+      "title": "Preview saved Jupyter notebooks in the artifact panel",
+      "url": "https://github.com/deer-flow/deerflow-extension-notebook-preview/pull/2",
+      "merged_at": "2026-12-21T00:30:45Z"
+    },
+    {
       "repository": "dllm-labs/mojo-dllm",
       "number": 310,
       "title": "Clarify CPU attention and Q6_K documentation",
@@ -362,6 +369,13 @@
       "merged_at": "2026-11-06T12:35:26Z"
     },
     {
+      "repository": "google/adk-go",
+      "number": 3042,
+      "title": "fix(agentanalytics): mark truncated evaluation traces as not ready",
+      "url": "https://github.com/google/adk-go/pull/3042",
+      "merged_at": "2026-12-21T11:21:10Z"
+    },
+    {
       "repository": "google/benchmark",
       "number": 2350,
       "title": "Clean up temporary benchmark output on errors",
@@ -423,6 +437,13 @@
       "title": "fix: recognize valid indented ATX headings as document titles",
       "url": "https://github.com/jzjzzzzzzz/agent-me/pull/133",
       "merged_at": "2026-09-08T11:14:02Z"
+    },
+    {
+      "repository": "khoj-ai/khoj",
+      "number": 1424,
+      "title": "fix: close PDF tempfile handle before loading so Windows can reopen it",
+      "url": "https://github.com/khoj-ai/khoj/pull/1424",
+      "merged_at": "2026-12-20T02:20:32Z"
     },
     {
       "repository": "kroxylicious/kroxylicious",
@@ -625,27 +646,27 @@
     {
       "name": "1andrevich/Re-filter-lists",
       "url": "https://github.com/1andrevich/Re-filter-lists",
-      "stars": 1379
+      "stars": 1381
     },
     {
       "name": "AcademySoftwareFoundation/MaterialX",
       "url": "https://github.com/AcademySoftwareFoundation/MaterialX",
-      "stars": 2334
+      "stars": 2345
     },
     {
       "name": "Agenta-AI/agenta",
       "url": "https://github.com/Agenta-AI/agenta",
-      "stars": 5000
+      "stars": 5006
     },
     {
       "name": "Bionus/imgbrd-grabber",
       "url": "https://github.com/Bionus/imgbrd-grabber",
-      "stars": 3254
+      "stars": 3257
     },
     {
       "name": "HKUDS/LightRAG",
       "url": "https://github.com/HKUDS/LightRAG",
-      "stars": 41222
+      "stars": 41251
     },
     {
       "name": "IzanVil/datasemver",
@@ -655,52 +676,57 @@
     {
       "name": "JqyModi/codex-multi-launcher",
       "url": "https://github.com/JqyModi/codex-multi-launcher",
-      "stars": 176
+      "stars": 177
     },
     {
       "name": "ONEARMY/community-platform",
       "url": "https://github.com/ONEARMY/community-platform",
-      "stars": 1416
+      "stars": 1417
     },
     {
       "name": "OpenHands/OpenHands",
       "url": "https://github.com/OpenHands/OpenHands",
-      "stars": 95829
+      "stars": 95990
     },
     {
       "name": "QwenLM/qwen-code",
       "url": "https://github.com/QwenLM/qwen-code",
-      "stars": 31464
+      "stars": 31509
     },
     {
       "name": "TheAlgorithms/Python",
       "url": "https://github.com/TheAlgorithms/Python",
-      "stars": 226865
+      "stars": 226890
     },
     {
       "name": "apache/arrow-rs",
       "url": "https://github.com/apache/arrow-rs",
-      "stars": 3696
+      "stars": 3695
     },
     {
       "name": "apache/nullaway",
       "url": "https://github.com/apache/nullaway",
-      "stars": 4153
+      "stars": 4154
     },
     {
       "name": "clastix/kamaji",
       "url": "https://github.com/clastix/kamaji",
-      "stars": 2119
+      "stars": 2121
+    },
+    {
+      "name": "deer-flow/deerflow-extension-notebook-preview",
+      "url": "https://github.com/deer-flow/deerflow-extension-notebook-preview",
+      "stars": 0
     },
     {
       "name": "dllm-labs/mojo-dllm",
       "url": "https://github.com/dllm-labs/mojo-dllm",
-      "stars": 625
+      "stars": 627
     },
     {
       "name": "finos/FDC3",
       "url": "https://github.com/finos/FDC3",
-      "stars": 278
+      "stars": 280
     },
     {
       "name": "firebase/superstatic",
@@ -720,32 +746,32 @@
     {
       "name": "getsotto/sotto-action",
       "url": "https://github.com/getsotto/sotto-action",
-      "stars": 10
+      "stars": 9
     },
     {
       "name": "gofiber/fiber",
       "url": "https://github.com/gofiber/fiber",
-      "stars": 41087
+      "stars": 41127
     },
     {
       "name": "google-deepmind/optax",
       "url": "https://github.com/google-deepmind/optax",
-      "stars": 2389
+      "stars": 2390
     },
     {
       "name": "google/adk-go",
       "url": "https://github.com/google/adk-go",
-      "stars": 9103
+      "stars": 9110
     },
     {
       "name": "google/benchmark",
       "url": "https://github.com/google/benchmark",
-      "stars": 10578
+      "stars": 10581
     },
     {
       "name": "google/pprof",
       "url": "https://github.com/google/pprof",
-      "stars": 9345
+      "stars": 9344
     },
     {
       "name": "guillermomolina/protos",
@@ -755,12 +781,12 @@
     {
       "name": "internetarchive/openlibrary",
       "url": "https://github.com/internetarchive/openlibrary",
-      "stars": 7033
+      "stars": 7037
     },
     {
       "name": "jax-ml/jax",
       "url": "https://github.com/jax-ml/jax",
-      "stars": 36805
+      "stars": 36815
     },
     {
       "name": "junixlabs/traceos",
@@ -773,6 +799,11 @@
       "stars": 608
     },
     {
+      "name": "khoj-ai/khoj",
+      "url": "https://github.com/khoj-ai/khoj",
+      "stars": 38511
+    },
+    {
       "name": "kroxylicious/kroxylicious",
       "url": "https://github.com/kroxylicious/kroxylicious",
       "stars": 338
@@ -780,22 +811,22 @@
     {
       "name": "lacs-project/sysknife",
       "url": "https://github.com/lacs-project/sysknife",
-      "stars": 370
+      "stars": 358
     },
     {
       "name": "libredb/libredb-studio",
       "url": "https://github.com/libredb/libredb-studio",
-      "stars": 1420
+      "stars": 1424
     },
     {
       "name": "marmelab/react-admin",
       "url": "https://github.com/marmelab/react-admin",
-      "stars": 27031
+      "stars": 27028
     },
     {
       "name": "nexmoe/VidBee",
       "url": "https://github.com/nexmoe/VidBee",
-      "stars": 11346
+      "stars": 11350
     },
     {
       "name": "nexmoe/vscode-monitor-pro",
@@ -805,37 +836,37 @@
     {
       "name": "oppia/oppia-android",
       "url": "https://github.com/oppia/oppia-android",
-      "stars": 426
+      "stars": 427
     },
     {
       "name": "orka-agents/orka",
       "url": "https://github.com/orka-agents/orka",
-      "stars": 55
+      "stars": 56
     },
     {
       "name": "orval-labs/orval",
       "url": "https://github.com/orval-labs/orval",
-      "stars": 6711
+      "stars": 6717
     },
     {
       "name": "puppeteer/puppeteer",
       "url": "https://github.com/puppeteer/puppeteer",
-      "stars": 95965
+      "stars": 95982
     },
     {
       "name": "pyro-ppl/numpyro",
       "url": "https://github.com/pyro-ppl/numpyro",
-      "stars": 2798
+      "stars": 2801
     },
     {
       "name": "roboflow/supervision",
       "url": "https://github.com/roboflow/supervision",
-      "stars": 52116
+      "stars": 52211
     },
     {
       "name": "slidevjs/slidev",
       "url": "https://github.com/slidevjs/slidev",
-      "stars": 49880
+      "stars": 49894
     },
     {
       "name": "soft-track/soft-track",
@@ -850,7 +881,7 @@
     {
       "name": "valyala/fasthttp",
       "url": "https://github.com/valyala/fasthttp",
-      "stars": 23532
+      "stars": 23531
     },
     {
       "name": "vyncint/termlens",

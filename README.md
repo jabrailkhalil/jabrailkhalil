@@ -12,7 +12,7 @@
 <p align="center">
   M.Sc. in Applied Mathematics and Computer Science · HSE University<br>
 <!-- UPSTREAM:START -->
-  <a href="./metrics/upstream-section.md"><strong>88 merged PRs across 48 projects</strong></a>, including JAX, Optax and Qwen Code.
+  <a href="./metrics/upstream-section.md"><strong>91 merged PRs across 50 projects</strong></a>, including JAX, Optax and Qwen Code.
 <!-- UPSTREAM:END -->
 </p>
 
