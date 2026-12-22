@@ -33,6 +33,8 @@
   <a href="https://github.com/jabrailkhalil/jax-reliability-notes"><img width="278" src="./assets/projects/jax-reliability-notes.svg" alt="JAX Reliability Notes — Reproduce numerical bugs and test fixes against the math."></a>
 </p>
 
+<p align="center"><sub><a href="./metrics/downloads.md">GitHub release downloads by project</a> · Updated twice daily</sub></p>
+
 <h3 align="center">Open source</h3>
 
 - **JAX** · I added [generalized Hermitian eigenproblems](https://github.com/jax-ml/jax/pull/41162) to `eigh`, with gradients for [all three problem types](https://github.com/jax-ml/jax/pull/41197).

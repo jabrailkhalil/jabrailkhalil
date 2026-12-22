@@ -1,0 +1,45 @@
+name: Refresh project downloads
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '43 2,14 * * *'
+  push:
+    branches: [main]
+    paths:
+      - .github/scripts/project_downloads.py
+      - .github/scripts/test_project_downloads.py
+      - .github/workflows/project-downloads.yml
+      - assets/projects/*.svg
+
+permissions:
+  contents: write
+
+concurrency:
+  group: project-downloads
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.repository == 'jabrailkhalil/jabrailkhalil' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python .github/scripts/test_project_downloads.py
+      - name: Fetch public release asset counts
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python .github/scripts/project_downloads.py
+      - name: Refresh cards only when values change
+        run: |
+          git add -- assets/projects/*.svg metrics/downloads.md
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m 'Refresh project download counts'
+          git push origin HEAD:main
