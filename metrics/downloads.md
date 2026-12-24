@@ -4,8 +4,8 @@ These totals count downloads of files attached to public releases and prerelease
 
 | Project | File downloads |
 | --- | ---: |
-| [Softbeam](https://github.com/jabrailkhalil/Softbeam/releases) | 18 |
-| [Click’n’Translate](https://github.com/jabrailkhalil/clickntranslate/releases) | 14,258 |
+| [Softbeam](https://github.com/jabrailkhalil/Softbeam/releases) | 19 |
+| [Click’n’Translate](https://github.com/jabrailkhalil/clickntranslate/releases) | 14,347 |
 | [Xynapse](https://github.com/jabrailkhalil/xynapse/releases) | 170 |
 | [Mesh Grid Studio](https://github.com/jabrailkhalil/MeshGridStudio/releases) | 9 |
 | [clickngoal](https://github.com/jabrailkhalil/clickngoal/releases) | 287 |
