@@ -46,7 +46,7 @@
   <path class="arrow" opacity=".23" d="M22 150h234v1H22z"/>
   <g class="arrow">
     <path transform="translate(22 163)" fill-rule="evenodd" d="M7 0h2v8h2V6h2v3h-2v2H9v2H7v-2H5V9H3V6h2v2h2ZM0 12h2v3h12v-3h2v5H0Z"/>
-    <text id="reach" x="47" y="177" font-size="14" font-weight="500"><tspan font-weight="700">14,189</tspan> downloads</text>
+    <text id="reach" x="47" y="177" font-size="14" font-weight="500"><tspan font-weight="700">14,258</tspan> downloads</text>
   </g>
   <!-- DOWNLOADS:END -->
 </svg>
