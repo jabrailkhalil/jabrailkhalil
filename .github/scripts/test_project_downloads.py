@@ -1,12 +1,24 @@
 """Offline checks for the profile card refresh."""
 from unittest import TestCase, main, mock
 from http.client import IncompleteRead
+import re
 import xml.etree.ElementTree as ET
 
 import project_downloads as cards
 
 
 class CardTests(TestCase):
+    def test_project_cards_follow_the_profile_order(self):
+        readme = (cards.ROOT / "README.md").read_text(encoding="utf-8")
+        links = re.findall(
+            r'<a href="https://github\.com/' + re.escape(cards.USER)
+            + r'/([^"]+)"><img [^>]*src="\./assets/projects/([^"]+)\.svg"',
+            readme,
+        )
+        self.assertEqual(cards.PROJECTS[0], "clicknwin")
+        self.assertEqual(len(set(cards.PROJECTS)), len(cards.PROJECTS))
+        self.assertEqual(links, [(repo, repo.lower()) for repo in cards.PROJECTS])
+
     def test_partial_http_body_is_retried(self):
         with mock.patch.object(cards, "github", side_effect=[IncompleteRead(b"["), []]), \
              mock.patch.object(cards.time, "sleep") as sleep:

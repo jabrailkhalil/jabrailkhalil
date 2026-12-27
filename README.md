@@ -25,8 +25,11 @@
 <h3 align="center">Projects &amp; research</h3>
 
 <p align="center">
+  <a href="https://github.com/jabrailkhalil/clicknwin"><img width="278" src="./assets/projects/clicknwin.svg" alt="Click’n’Win — Customize Windows, install apps and see what fills your drives."></a>
   <a href="https://github.com/jabrailkhalil/Softbeam"><img width="278" src="./assets/projects/softbeam.svg" alt="Softbeam — Turn your screen into a ring light for calls on Windows and macOS."></a>
   <a href="https://github.com/jabrailkhalil/clickntranslate"><img width="278" src="./assets/projects/clickntranslate.svg" alt="Click’n’Translate — Translate game dialogue as it changes, even offline."></a>
+  <a href="https://github.com/jabrailkhalil/clicknsearch"><img width="278" src="./assets/projects/clicknsearch.svg" alt="Click’n’Search — Find files, folders and apps by name, path or extension."></a>
+  <a href="https://github.com/jabrailkhalil/clicknclean"><img width="278" src="./assets/projects/clicknclean.svg" alt="Click’n’Clean — Review caches and temporary files before clearing them."></a>
   <a href="https://github.com/jabrailkhalil/xynapse"><img width="278" src="./assets/projects/xynapse.svg" alt="Xynapse — An IDE where AI agents review each other’s plans before coding."></a>
   <a href="https://github.com/jabrailkhalil/MeshGridStudio"><img width="278" src="./assets/projects/meshgridstudio.svg" alt="Mesh Grid Studio — Compare three ways to build structured 2D and 3D meshes."></a>
   <a href="https://github.com/jabrailkhalil/clickngoal"><img width="278" src="./assets/projects/clickngoal.svg" alt="clickngoal — Keep a daily journal with people working toward similar goals."></a>
