@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "verified_on": "2026-12-21",
+  "verified_on": "2026-12-28",
   "username": "jabrailkhalil",
   "query": "is:pr author:jabrailkhalil is:merged -user:jabrailkhalil",
   "pull_requests": [
@@ -215,6 +215,48 @@
       "merged_at": "2026-12-03T02:49:28Z"
     },
     {
+      "repository": "TelegramMessenger/Loom",
+      "number": 1147,
+      "title": "Mark controls in busy LoomDesktop views as disabled for screen readers",
+      "url": "https://github.com/TelegramMessenger/Loom/pull/1147",
+      "merged_at": "2026-12-22T20:34:16Z"
+    },
+    {
+      "repository": "TelegramMessenger/Loom",
+      "number": 1215,
+      "title": "Fix LoomUI type-checking on Xcode 26.2",
+      "url": "https://github.com/TelegramMessenger/Loom/pull/1215",
+      "merged_at": "2026-12-22T21:41:41Z"
+    },
+    {
+      "repository": "TelegramMessenger/Loom",
+      "number": 1376,
+      "title": "Keep Home and End on the current line in masked desktop fields",
+      "url": "https://github.com/TelegramMessenger/Loom/pull/1376",
+      "merged_at": "2026-12-22T23:11:43Z"
+    },
+    {
+      "repository": "TelegramMessenger/telegram-macos",
+      "number": 1791,
+      "title": "Keep mailto and tel links when opening or sharing on Linux and Windows",
+      "url": "https://github.com/TelegramMessenger/telegram-macos/pull/1791",
+      "merged_at": "2026-12-22T20:26:51Z"
+    },
+    {
+      "repository": "TelegramMessenger/telegram-macos",
+      "number": 3269,
+      "title": "Keep draft links when cancelling marked text in the portable editor",
+      "url": "https://github.com/TelegramMessenger/telegram-macos/pull/3269",
+      "merged_at": "2026-12-24T13:41:09Z"
+    },
+    {
+      "repository": "TelegramMessenger/telegram-macos",
+      "number": 3321,
+      "title": "Keep invalid Windows memory readings from rearming low-memory warnings",
+      "url": "https://github.com/TelegramMessenger/telegram-macos/pull/3321",
+      "merged_at": "2026-12-24T15:07:04Z"
+    },
+    {
       "repository": "TheAlgorithms/Python",
       "number": 15228,
       "title": "fix(sorts): validate bucket count in bucket_sort",
@@ -243,6 +285,20 @@
       "merged_at": "2026-09-15T15:36:22Z"
     },
     {
+      "repository": "bytedance/deer-flow",
+      "number": 9771,
+      "title": "docs(blog): open Jupyter notebooks in DeerFlow without a kernel (EN/ZH)",
+      "url": "https://github.com/bytedance/deer-flow/pull/9771",
+      "merged_at": "2026-12-24T23:28:21Z"
+    },
+    {
+      "repository": "bytedance/deer-flow",
+      "number": 9774,
+      "title": "docs(persistence): keep scheduled task guidance within the 6 KiB budget",
+      "url": "https://github.com/bytedance/deer-flow/pull/9774",
+      "merged_at": "2026-12-24T22:53:28Z"
+    },
+    {
       "repository": "clastix/kamaji",
       "number": 1311,
       "title": "fix(konnectivity): render egress selector flag in deterministic position",
@@ -250,11 +306,46 @@
       "merged_at": "2026-09-12T08:16:15Z"
     },
     {
+      "repository": "deer-flow/deer-flow-devops",
+      "number": 50,
+      "title": "Prefix user logins in generated CODEOWNERS",
+      "url": "https://github.com/deer-flow/deer-flow-devops/pull/50",
+      "merged_at": "2026-12-22T02:54:07Z"
+    },
+    {
+      "repository": "deer-flow/deer-flow-registry",
+      "number": 20,
+      "title": "List Notebook Preview in the extension catalog",
+      "url": "https://github.com/deer-flow/deer-flow-registry/pull/20",
+      "merged_at": "2026-12-22T15:56:33Z"
+    },
+    {
       "repository": "deer-flow/deerflow-extension-notebook-preview",
       "number": 2,
       "title": "Preview saved Jupyter notebooks in the artifact panel",
       "url": "https://github.com/deer-flow/deerflow-extension-notebook-preview/pull/2",
       "merged_at": "2026-12-21T00:30:45Z"
+    },
+    {
+      "repository": "deer-flow/deerflow-extension-notebook-preview",
+      "number": 4,
+      "title": "Fix the two user references in CODEOWNERS",
+      "url": "https://github.com/deer-flow/deerflow-extension-notebook-preview/pull/4",
+      "merged_at": "2026-12-21T16:59:57Z"
+    },
+    {
+      "repository": "deer-flow/deerflow-extension-notebook-preview",
+      "number": 5,
+      "title": "Document notebook viewer compatibility with DeerFlow 2.2.0 and the tested dev build",
+      "url": "https://github.com/deer-flow/deerflow-extension-notebook-preview/pull/5",
+      "merged_at": "2026-12-22T14:50:33Z"
+    },
+    {
+      "repository": "deer-flow/deerflow-extension-notebook-preview",
+      "number": 6,
+      "title": "Flag saved errors hidden by the notebook output limit",
+      "url": "https://github.com/deer-flow/deerflow-extension-notebook-preview/pull/6",
+      "merged_at": "2026-12-24T18:44:37Z"
     },
     {
       "repository": "dllm-labs/mojo-dllm",
@@ -376,6 +467,13 @@
       "merged_at": "2026-12-21T11:21:10Z"
     },
     {
+      "repository": "google/adk-go",
+      "number": 3185,
+      "title": "fix(agentanalytics): include failed tool responses in evaluation traces",
+      "url": "https://github.com/google/adk-go/pull/3185",
+      "merged_at": "2026-12-27T23:07:24Z"
+    },
+    {
       "repository": "google/benchmark",
       "number": 2350,
       "title": "Clean up temporary benchmark output on errors",
@@ -388,13 +486,6 @@
       "title": "internal/report: include the last byte in disassembly",
       "url": "https://github.com/google/pprof/pull/1034",
       "merged_at": "2026-10-03T20:08:31Z"
-    },
-    {
-      "repository": "guillermomolina/protos",
-      "number": 315,
-      "title": "Examples: add isolated parallel execution cookbook program (#12)",
-      "url": "https://github.com/guillermomolina/protos/pull/315",
-      "merged_at": "2026-09-11T15:18:21Z"
     },
     {
       "repository": "internetarchive/openlibrary",
@@ -572,6 +663,20 @@
       "merged_at": "2026-09-11T12:24:35Z"
     },
     {
+      "repository": "plotly/plotly.js",
+      "number": 8270,
+      "title": "Add spline support to scattergl",
+      "url": "https://github.com/plotly/plotly.js/pull/8270",
+      "merged_at": "2026-12-23T19:48:17Z"
+    },
+    {
+      "repository": "protoslang/protos",
+      "number": 315,
+      "title": "Examples: add isolated parallel execution cookbook program (#12)",
+      "url": "https://github.com/protoslang/protos/pull/315",
+      "merged_at": "2026-09-11T15:18:21Z"
+    },
+    {
       "repository": "puppeteer/puppeteer",
       "number": 15445,
       "title": "docs: clarify JavaScript coverage across navigations",
@@ -646,27 +751,27 @@
     {
       "name": "1andrevich/Re-filter-lists",
       "url": "https://github.com/1andrevich/Re-filter-lists",
-      "stars": 1381
+      "stars": 1383
     },
     {
       "name": "AcademySoftwareFoundation/MaterialX",
       "url": "https://github.com/AcademySoftwareFoundation/MaterialX",
-      "stars": 2345
+      "stars": 2361
     },
     {
       "name": "Agenta-AI/agenta",
       "url": "https://github.com/Agenta-AI/agenta",
-      "stars": 5006
+      "stars": 5021
     },
     {
       "name": "Bionus/imgbrd-grabber",
       "url": "https://github.com/Bionus/imgbrd-grabber",
-      "stars": 3257
+      "stars": 3266
     },
     {
       "name": "HKUDS/LightRAG",
       "url": "https://github.com/HKUDS/LightRAG",
-      "stars": 41251
+      "stars": 41348
     },
     {
       "name": "IzanVil/datasemver",
@@ -676,42 +781,67 @@
     {
       "name": "JqyModi/codex-multi-launcher",
       "url": "https://github.com/JqyModi/codex-multi-launcher",
-      "stars": 177
+      "stars": 179
     },
     {
       "name": "ONEARMY/community-platform",
       "url": "https://github.com/ONEARMY/community-platform",
-      "stars": 1417
+      "stars": 1420
     },
     {
       "name": "OpenHands/OpenHands",
       "url": "https://github.com/OpenHands/OpenHands",
-      "stars": 95990
+      "stars": 96571
     },
     {
       "name": "QwenLM/qwen-code",
       "url": "https://github.com/QwenLM/qwen-code",
-      "stars": 31509
+      "stars": 31632
+    },
+    {
+      "name": "TelegramMessenger/Loom",
+      "url": "https://github.com/TelegramMessenger/Loom",
+      "stars": 290
+    },
+    {
+      "name": "TelegramMessenger/telegram-macos",
+      "url": "https://github.com/TelegramMessenger/telegram-macos",
+      "stars": 302
     },
     {
       "name": "TheAlgorithms/Python",
       "url": "https://github.com/TheAlgorithms/Python",
-      "stars": 226890
+      "stars": 227049
     },
     {
       "name": "apache/arrow-rs",
       "url": "https://github.com/apache/arrow-rs",
-      "stars": 3695
+      "stars": 3701
     },
     {
       "name": "apache/nullaway",
       "url": "https://github.com/apache/nullaway",
-      "stars": 4154
+      "stars": 4157
+    },
+    {
+      "name": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "stars": 86937
     },
     {
       "name": "clastix/kamaji",
       "url": "https://github.com/clastix/kamaji",
-      "stars": 2121
+      "stars": 2124
+    },
+    {
+      "name": "deer-flow/deer-flow-devops",
+      "url": "https://github.com/deer-flow/deer-flow-devops",
+      "stars": 1
+    },
+    {
+      "name": "deer-flow/deer-flow-registry",
+      "url": "https://github.com/deer-flow/deer-flow-registry",
+      "stars": 0
     },
     {
       "name": "deer-flow/deerflow-extension-notebook-preview",
@@ -721,12 +851,12 @@
     {
       "name": "dllm-labs/mojo-dllm",
       "url": "https://github.com/dllm-labs/mojo-dllm",
-      "stars": 627
+      "stars": 634
     },
     {
       "name": "finos/FDC3",
       "url": "https://github.com/finos/FDC3",
-      "stars": 280
+      "stars": 281
     },
     {
       "name": "firebase/superstatic",
@@ -736,7 +866,7 @@
     {
       "name": "future-agi/traceAI",
       "url": "https://github.com/future-agi/traceAI",
-      "stars": 275
+      "stars": 283
     },
     {
       "name": "genkit-ai/genkit-python",
@@ -746,47 +876,42 @@
     {
       "name": "getsotto/sotto-action",
       "url": "https://github.com/getsotto/sotto-action",
-      "stars": 9
+      "stars": 8
     },
     {
       "name": "gofiber/fiber",
       "url": "https://github.com/gofiber/fiber",
-      "stars": 41127
+      "stars": 41229
     },
     {
       "name": "google-deepmind/optax",
       "url": "https://github.com/google-deepmind/optax",
-      "stars": 2390
+      "stars": 2391
     },
     {
       "name": "google/adk-go",
       "url": "https://github.com/google/adk-go",
-      "stars": 9110
+      "stars": 9141
     },
     {
       "name": "google/benchmark",
       "url": "https://github.com/google/benchmark",
-      "stars": 10581
+      "stars": 10594
     },
     {
       "name": "google/pprof",
       "url": "https://github.com/google/pprof",
-      "stars": 9344
-    },
-    {
-      "name": "guillermomolina/protos",
-      "url": "https://github.com/guillermomolina/protos",
-      "stars": 4
+      "stars": 9346
     },
     {
       "name": "internetarchive/openlibrary",
       "url": "https://github.com/internetarchive/openlibrary",
-      "stars": 7037
+      "stars": 7056
     },
     {
       "name": "jax-ml/jax",
       "url": "https://github.com/jax-ml/jax",
-      "stars": 36815
+      "stars": 36852
     },
     {
       "name": "junixlabs/traceos",
@@ -796,12 +921,12 @@
     {
       "name": "jzjzzzzzzz/agent-me",
       "url": "https://github.com/jzjzzzzzzz/agent-me",
-      "stars": 608
+      "stars": 615
     },
     {
       "name": "khoj-ai/khoj",
       "url": "https://github.com/khoj-ai/khoj",
-      "stars": 38511
+      "stars": 38555
     },
     {
       "name": "kroxylicious/kroxylicious",
@@ -811,27 +936,27 @@
     {
       "name": "lacs-project/sysknife",
       "url": "https://github.com/lacs-project/sysknife",
-      "stars": 358
+      "stars": 360
     },
     {
       "name": "libredb/libredb-studio",
       "url": "https://github.com/libredb/libredb-studio",
-      "stars": 1424
+      "stars": 1434
     },
     {
       "name": "marmelab/react-admin",
       "url": "https://github.com/marmelab/react-admin",
-      "stars": 27028
+      "stars": 27032
     },
     {
       "name": "nexmoe/VidBee",
       "url": "https://github.com/nexmoe/VidBee",
-      "stars": 11350
+      "stars": 11374
     },
     {
       "name": "nexmoe/vscode-monitor-pro",
       "url": "https://github.com/nexmoe/vscode-monitor-pro",
-      "stars": 223
+      "stars": 222
     },
     {
       "name": "oppia/oppia-android",
@@ -846,27 +971,37 @@
     {
       "name": "orval-labs/orval",
       "url": "https://github.com/orval-labs/orval",
-      "stars": 6717
+      "stars": 6740
+    },
+    {
+      "name": "plotly/plotly.js",
+      "url": "https://github.com/plotly/plotly.js",
+      "stars": 18435
+    },
+    {
+      "name": "protoslang/protos",
+      "url": "https://github.com/protoslang/protos",
+      "stars": 6
     },
     {
       "name": "puppeteer/puppeteer",
       "url": "https://github.com/puppeteer/puppeteer",
-      "stars": 95982
+      "stars": 96010
     },
     {
       "name": "pyro-ppl/numpyro",
       "url": "https://github.com/pyro-ppl/numpyro",
-      "stars": 2801
+      "stars": 2804
     },
     {
       "name": "roboflow/supervision",
       "url": "https://github.com/roboflow/supervision",
-      "stars": 52211
+      "stars": 52344
     },
     {
       "name": "slidevjs/slidev",
       "url": "https://github.com/slidevjs/slidev",
-      "stars": 49894
+      "stars": 49971
     },
     {
       "name": "soft-track/soft-track",
@@ -881,17 +1016,17 @@
     {
       "name": "valyala/fasthttp",
       "url": "https://github.com/valyala/fasthttp",
-      "stars": 23531
+      "stars": 23534
     },
     {
       "name": "vyncint/termlens",
       "url": "https://github.com/vyncint/termlens",
-      "stars": 32
+      "stars": 33
     },
     {
       "name": "xberg-io/html-to-markdown",
       "url": "https://github.com/xberg-io/html-to-markdown",
-      "stars": 906
+      "stars": 908
     }
   ]
 }
