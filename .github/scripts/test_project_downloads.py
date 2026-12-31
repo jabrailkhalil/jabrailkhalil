@@ -8,16 +8,26 @@ import project_downloads as cards
 
 
 class CardTests(TestCase):
-    def test_project_cards_follow_the_profile_order(self):
-        readme = (cards.ROOT / "README.md").read_text(encoding="utf-8")
-        links = re.findall(
+    @staticmethod
+    def card_links(page):
+        return re.findall(
             r'<a href="https://github\.com/' + re.escape(cards.USER)
             + r'/([^"]+)"><img [^>]*src="\./assets/projects/([^"]+)\.svg"',
-            readme,
+            (cards.ROOT / page).read_text(encoding="utf-8"),
         )
+
+    def test_catalog_covers_every_tracked_project_in_order(self):
+        links = self.card_links("PROJECTS.md")
         self.assertEqual(cards.PROJECTS[0], "clicknwin")
         self.assertEqual(len(set(cards.PROJECTS)), len(cards.PROJECTS))
         self.assertEqual(links, [(repo, repo.lower()) for repo in cards.PROJECTS])
+
+    def test_profile_features_three_distinct_cards_from_catalog(self):
+        featured = self.card_links("README.md")
+        self.assertEqual(len(featured), 3)
+        self.assertEqual(len(set(featured)), 3)
+        self.assertTrue(set(featured) <= set(self.card_links("PROJECTS.md")))
+        self.assertIn('href="./PROJECTS.md"', (cards.ROOT / "README.md").read_text(encoding="utf-8"))
 
     def test_partial_http_body_is_retried(self):
         with mock.patch.object(cards, "github", side_effect=[IncompleteRead(b"["), []]), \

@@ -8,7 +8,11 @@ import xml.etree.ElementTree as ET
 from update_upstream import USER, github
 
 ROOT = Path(__file__).resolve().parents[2]
-PROJECTS = ("clicknwin", "Softbeam", "clickntranslate", "clicknsearch", "clicknclean", "xynapse", "MeshGridStudio", "clickngoal", "jax-reliability-notes")
+PROJECTS = (
+    "clicknwin", "Softbeam", "clickntranslate", "clicknsearch", "clicknclean", "shifrus",
+    "xynapse", "clickngoal",
+    "MeshGridStudio", "jax-reliability-notes",
+)
 START, END = "<!-- DOWNLOADS:START -->", "<!-- DOWNLOADS:END -->"
 
 
