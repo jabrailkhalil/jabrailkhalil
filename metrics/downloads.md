@@ -6,11 +6,11 @@ These totals count downloads of files attached to public releases and prerelease
 | --- | ---: |
 | [Click’n’Win](https://github.com/jabrailkhalil/clicknwin/releases) | 162 |
 | [Softbeam](https://github.com/jabrailkhalil/Softbeam/releases) | 68 |
-| [Click’n’Translate](https://github.com/jabrailkhalil/clickntranslate/releases) | 15,318 |
+| [Click’n’Translate](https://github.com/jabrailkhalil/clickntranslate/releases) | 15,410 |
 | [Click’n’Search](https://github.com/jabrailkhalil/clicknsearch/releases) | 6 |
 | [Click’n’Clean](https://github.com/jabrailkhalil/clicknclean/releases) | 5 |
-| [Shifrus](https://github.com/jabrailkhalil/shifrus/releases) | 52 |
-| [Xynapse](https://github.com/jabrailkhalil/xynapse/releases) | 289 |
+| [Shifrus](https://github.com/jabrailkhalil/shifrus/releases) | 55 |
+| [Xynapse](https://github.com/jabrailkhalil/xynapse/releases) | 290 |
 | [clickngoal](https://github.com/jabrailkhalil/clickngoal/releases) | 287 |
 | [Mesh Grid Studio](https://github.com/jabrailkhalil/MeshGridStudio/releases) | 9 |
 | [JAX Reliability Notes](https://github.com/jabrailkhalil/jax-reliability-notes) | No release files |
