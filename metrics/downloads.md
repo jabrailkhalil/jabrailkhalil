@@ -4,9 +4,9 @@ These totals count downloads of files attached to public releases and prerelease
 
 | Project | File downloads |
 | --- | ---: |
-| [Click’n’Win](https://github.com/jabrailkhalil/clicknwin/releases) | 162 |
+| [Click’n’Win](https://github.com/jabrailkhalil/clicknwin/releases) | 163 |
 | [Softbeam](https://github.com/jabrailkhalil/Softbeam/releases) | 68 |
-| [Click’n’Translate](https://github.com/jabrailkhalil/clickntranslate/releases) | 15,410 |
+| [Click’n’Translate](https://github.com/jabrailkhalil/clickntranslate/releases) | 15,507 |
 | [Click’n’Search](https://github.com/jabrailkhalil/clicknsearch/releases) | 6 |
 | [Click’n’Clean](https://github.com/jabrailkhalil/clicknclean/releases) | 5 |
 | [Shifrus](https://github.com/jabrailkhalil/shifrus/releases) | 55 |
